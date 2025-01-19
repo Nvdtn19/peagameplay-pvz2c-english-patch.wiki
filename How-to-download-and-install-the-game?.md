@@ -4,7 +4,7 @@
 > Note 2:
 > BlueStacks and Nox don't work sometimes, try using MEmu, MuMu or LDPlayer. To workaround BlueStacks you can use BlueStacks 5 Android 11 instance
 
-# 🌱 Plants vs. Zombies 2 (Chinese version) 🌱】(🤖 Android 🤖
+# 🤖 Android 🤖
 
 360 (easiest way to get the game since it has a video tutorial)
 https://www.youtube.com/watch?v=iX9K-Ir1Vsg
@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=iX9K-Ir1Vsg
 If you want to try another store, check this page
 https://docs.qq.com/doc/DeUhaVnJBbURscEVJ
 
-# 🌱 Plants vs. Zombies 2 (Chinese version) 🌱】(🍎 iOS 🍎)
+# 🍎 iOS 🍎
 
 App Store Link [https://apps.apple.com/cn/app/植物大战僵尸2/id639516529?l=en&uo=4](https://apps.apple.com/cn/app/%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B82/id639516529?l=en&uo=4)
 
