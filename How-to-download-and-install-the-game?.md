@@ -26,7 +26,7 @@ https://youtu.be/mOwnTvaGuUU
 If the game asks you to verify with an ID/Name, you can try with these, you just need to copy paste them with one that works:
 
 - https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q
-- https://drive.google.com/file/d/1hx17p0O9VpEfXe8yjQKKcMRRtU0t-kwU/view
+- https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh
 
 If you're iOS and don't know how to copy-paste, you can try these alternatives:
 
