@@ -20,7 +20,7 @@ If you want to try another variants of the game than 360 and Xiaomi, [check this
 
 * [iOS version video tutorial](https://youtu.be/mOwnTvaGuUU)
 
-> If for some reason you can't download the above links or you want to get direct links to the game from certain/specific app stores, join the [Floral Federation server](https://discord.gg/pvz) in Discord and refer to the direct links of **@Chinese Version Update Notifier** in the **#pvz-cn-announcements** channel.
+> If for some reason you can't download the above links or you want to get direct APK links to the game from certain/specific app stores, join the [Floral Federation server](https://discord.gg/pvz) in Discord and refer to the direct links of **@Chinese Version Update Notifier** in the **#pvz-cn-announcements** channel.
 
 # ID VERIFICATION IN CASE YOU NEED IT
 
