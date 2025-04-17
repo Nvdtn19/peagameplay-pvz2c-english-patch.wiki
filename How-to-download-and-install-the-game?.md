@@ -6,13 +6,15 @@
 
 # 🤖 Android 🤖
 
-* [【**Talkweb**】(Only use this if you already have a TalkWeb account before. THERE IS CURRENTLY NO WAY OF CREATING A NEW PVZ2C TALKWEB ACCOUNT NOW](http://g.talkyun.com.cn/files/pvz2-tw.html?myos=android)
+* [【**Talkweb**】(Only use this if you already have a TalkWeb account before. **THERE IS CURRENTLY NO WAY OF CREATING A NEW PVZ2C TALKWEB ACCOUNT NOW)**](http://g.talkyun.com.cn/files/pvz2-tw.html?myos=android)
 
-* [【**360 or Xiaomi version**】 (easiest way to get the game since it has a video tutorial)](https://youtu.be/ets2C7dTXyU)
+* [【**Lenovo version - RECOMMEND**】 ](https://www.lenovomm.com/appdetail/com.popcap.pvz2cthdlx/1015) ([tutorial](https://youtu.be/bfxErjhg9eM))
 
-- [**Mirror download link for Talkweb, 360, 4399, Xiaomi, Bilibili version by CyberStebe** (The APK here also come with device binding limit bypass, NOT ALWAYS have the latest version)](https://nephobox.com/s/1_2Xe41J2I_T8EgNaQfWfMw)
+* [【**Xiaomi version**】](https://app.xiaomi.com/details?id=com.popcap.pvz2cthdxm) or  [【**360 version**】](https://m.app.so.com/detail/index?id=771431) ([tutorial](https://youtu.be/ets2C7dTXyU))
 
-If you want to try another variants of the game than 360 and Xiaomi, [check this page.](https://docs.qq.com/doc/DeUhaVnJBbURscEVJ)
+- [**Mirror download link by CyberStebe** (The APK here also come with device binding limit bypass which allows you to play the game in multiple devices, but note that it's not always have the latest version)](https://nephobox.com/s/1_2Xe41J2I_T8EgNaQfWfMw)
+
+* [If you want to try another store, check this page.](https://docs.qq.com/doc/DeUhaVnJBbURscEVJ)
 
 # 🍎 iOS 🍎
 
