@@ -7,7 +7,7 @@ __**Android**__
 * [【**Talkweb version**】](http://g.talkyun.com.cn/files/pvz2-tw.html?myos=android) (Only use this if you already have a TalkWeb account before. **THERE IS CURRENTLY NO WAY OF CREATING A NEW PVZ2C TALKWEB ACCOUNT NOW**)
 * [【**Lenovo version - RECOMMEND**】 ](https://3g.lenovomm.com/w3g/yydownload/com.popcap.pvz2cthdlx/17071) ([video tutorial](https://youtu.be/bfxErjhg9eM))
 * [【**Xiaomi version**】](https://app.xiaomi.com/details?id=com.popcap.pvz2cthdxm) or  [【**360**】](https://m.app.so.com/detail/index?id=771431) ([video tutorial](https://youtu.be/ets2C7dTXyU))
-* [【** Mirror download link** 】](https://github.com/Archiver2c/pvz2c-mirror/releases) (might have faster speed than official download link)
+* [【 Mirror download link 】](https://github.com/Archiver2c/pvz2c-mirror/releases) (might have faster speed than official download link)
 * [If you want to try another store, check this page.](https://docs.qq.com/doc/DeUhaVnJBbURscEVJ)
 
 ## CHINESE ID VERIFICATION
