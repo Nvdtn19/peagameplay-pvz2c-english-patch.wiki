@@ -54,7 +54,13 @@ Given the game won't allow you to paste the Chinese ID directly, you will need t
 
  * Open your devive Settings app.
  * Pull down to reveal the search bar and type "Text Replacement", or go to General > Keyboard > Text Replacement.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b7780511-a50e-44b7-95a5-36bff799304f" />
+
  * Tap the + (Plus) icon in the top right corner, to add a new shortcut.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/ef5608a5-565c-4def-a1c8-b00fe4395ae6" />
+
  * Create Name Shortcut:
    * Phrase: Copy and paste this Chinese name: 王天祺
    * Shortcut: Type cnid
@@ -65,49 +71,65 @@ Given the game won't allow you to paste the Chinese ID directly, you will need t
    * Shortcut: Type cnidd
    * Tap Save.
 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/79845379-5da4-4bdb-bb6b-3c5b53ea9f8f" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/242597cb-e5e3-4ce3-b1f8-3c5f0fa6748a" />
+
 Part 2: In-Game Account Binding & Verification
 
-Now launch the game and follow these steps to bind your account and verify your identity.
+Now launch the game and follow these steps to bind your account and verify the identity.
 
-Step 1: Open Account Binding
-On the main game screen, tap the Account Bind button (the icon with blue and orange arrows labeled 账号绑定) located on the left side.
+Step 1: On the main game screen, tap the Account Bind button (the icon with blue and orange arrows labeled 账号绑定) located on the left side.
 
-Step 2: Bind with Apple
-A menu will appear. Tap the purple button labeled 通过 Apple 登录 (Bind with Apple).
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/cfcdf78a-c0a6-4c25-845a-af2b399250a5" />
 
-Step 3: Confirm Binding
-A confirmation pop-up will appear explaining that binding saves your progress. Tap the purple 确定 (Confirm) button on the left.
+Step 2: A menu will appear. Tap the purple button labeled 通过 Apple 登录 (Bind with Apple).
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4ff61271-1ebe-4092-a6fd-99f758a2408b" />
+
+Step 3: A confirmation pop-up will appear explaining that binding saves your progress. Tap the purple 确定 (Confirm) button on the left.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e3a9fff3-2fcd-4f17-9599-3875f188fc36" />
 
 If you want to import (transfer) your progress from another device, tap the button labeled 账号转移 (Account Transfer), tap the green button on the right with the Apple icon to sync your progress, but note that you can't have your progress in both of two devices at the same time. 
 
-Step 5: Start the Game
-Once logged in, tap the large purple button 开始游戏 (Start Game) in the center of the screen.
+Step 5: Once bound, tap the large purple button 开始游戏 (Start Game) in the center of the screen.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b27ddd77-ae84-41d8-b6d4-4440cb7fdcfc" />
 
 Step 6: Real-Name Verification
+
 A green pop-up titled 实名认证 will appear. This is required to play. Use the shortcuts you created in Part 1:
  * Name Field (姓名): Tap the box, type cnid on your keyboard, and press Space. It will automatically change to 王天祺.
  * ID Field (身份证号): Tap the box, type cnidd, and press Space. It will automatically fill in the long ID number.
  * Submit: Tap the green button 认证 (Verify) to finish.
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6cb8361a-ff32-4d15-bcf5-342cc615d847" />
+
 You should now be able to enter the game!
 
 # PvZ3 Chinese version
-This version is more user-friendly and allows you to paste the ID directly without needing the text replacement trick (though if you already set up the shortcuts, they will still work here too).
+Step 1: On the main title screen, tap the large green button 登录 (Login/Start).
 
-Step 1: Enter the Game
-On the main title screen, tap the large green button 登录 (Login/Start).
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0f5c2084-75cf-41a0-acec-09c9761e1be2" />
 
-Step 2: Initial Login
-On the login screen showing the "Mobile Login" pop-up:
+Step 2: On the login screen showing the "Mobile Login" pop-up:
  * Check the Box: Tap the small checkbox next to the agreement text (Terms of Service/Privacy Policy) at the bottom.
  * Select Apple Login: Tap the Apple icon labeled "apple" to sign in with your Apple ID.
 
-Step 3: Verification Prompt
-A "Game Health Warning" pop-up will appear stating that real-name verification is required. Tap the orange button 前往认证 (Go to Verify).
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/022213d5-f6e4-4182-b640-5777a53122a6" />
+
+Step 3: A "Game Health Warning" pop-up will appear stating that real-name verification is required. Tap the orange button 前往认证 (Go to Verify).
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c7856261-79eb-4945-a33e-e7e2d8791216" />
 
 Step 4: Real-Name Verification
 You will see a simple white pop-up with two grey input fields. You can use the same credentials as before:
  * Name (姓名): Paste or type the name: 王天祺
  * ID (身份证): Paste or type the ID number: 339005199809123329
  * Submit: Tap the grey bar at the bottom labeled 提交 (Submit).
-Once submitted, you should be fully verified and able to play PvZ 3!
+
+This version is more user-friendly and allows you to paste the ID directly without needing the text replacement trick (though if you already set up the shortcuts, they will still work here too).
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/1e69e179-49e9-43ea-9d94-f2d1f9cde628" />
+
+Once submitted, you should be fully verified and able to play PvZ3C!
