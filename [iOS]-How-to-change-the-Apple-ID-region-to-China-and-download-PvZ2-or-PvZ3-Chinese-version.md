@@ -136,22 +136,7 @@ This version is more user-friendly and allows you to paste the ID directly witho
 Once submitted, you should be fully verified and able to play PvZ3C!
 
 # Notes about paying in the game
-Summary: the iOS ecosystem is the worst place to do it. Android is far more flexible for paying in the game. They often pop up a direct Alipay or WeChat Pay QR code on the screen, and given that flexible method, you can sometimes scan this QR code using your foreign-verified Alipay app (linked to your international Visa/Mastercard). While not guaranteed for all games, it has a much higher success rate than Apple's strict binding system. Also, the Chinese versions of PvZ are generous with free rewards compared to the international versions, so you can progress comfortably without paying. If you absolutely need to spend money, see below.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Summary: the iOS ecosystem is the worst place to do it. Android is far more flexible for paying in the game. They often pop up a direct Alipay or WeChat Pay QR code on the screen, and given that flexible method, you can sometimes scan this QR code using your foreign-verified Alipay app (linked to your international Visa/Mastercard). While not guaranteed for all games, it has a much higher success rate than Apple's strict binding system. Also, the Chinese versions of PvZ are generous with free rewards compared to the international versions, so you can progress comfortably without paying. If you absolutely need to spend money, see below.**
 
 The current possible method of paying in the game in the iOS version are using Alipay/WeChat Pay or iTunes Chinese Gift Cards.
 
