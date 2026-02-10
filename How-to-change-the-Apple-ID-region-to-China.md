@@ -3,7 +3,7 @@ Important Notes:
  * Once changed, some parts of the App Store interface will switch to Chinese.
 
 Step 1: Open the App Store on your iPhone. Tap the User Profile icon (the blue avatar) in the top right corner of the screen.
-![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470760714015608893/IMG_5082.png)
+![alt](https://web.archive.org/web/20260210125843/https://cdn.discordapp.com/attachments/1049001144074125354/1470760714015608893/IMG_5082.png?ex=698c7827&is=698b26a7&hm=9eddb8683b46f5eeb6db43a79d1df4fdbdb1d71b64bd4d4c8e6a4b65280a4250&)
 
 Step 2: At the top of the Account menu, tap on your Name / Apple ID (e.g., the section showing your email address). You may be asked to verify your identity with Face ID or your password.
 
