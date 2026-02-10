@@ -49,6 +49,7 @@ Once you're done, search "PvZ" in the App Store and download the game directly.
 # PvZ2 Chinese version
 
 Part 1: Setting Up Text Replacements 
+
 Given the game won't allow you to paste the Chinese ID directly, you will need to set up the Text Replacements feature so don't have to manually type complex Chinese characters or long ID numbers later.
 
  * Open your devive Settings app.
