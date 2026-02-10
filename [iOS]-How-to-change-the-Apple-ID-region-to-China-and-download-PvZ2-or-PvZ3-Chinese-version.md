@@ -1,6 +1,6 @@
 # Changing regions
 Important Notes:
- * You cannot change your region if you have active Apple subscriptions (like Apple Music, TV+, or iCloud storage) or an active Store Credit balance. You must cancel subscriptions and spend your balance first. **If you absolutely cannot cancel them, create a brand new Apple Account and set the App Store region of that specific account to China, rather than trying to change the region on your main account.**
+ * You cannot change your region if you have active Apple subscriptions (like Apple Music, TV+, or iCloud storage) or an active Store Credit balance. You must cancel subscriptions and spend your balance first. **If you absolutely cannot cancel them, create a brand new Apple Account and set the App Store region of that specific account to China, and use that account to download from Chinese App Store, rather than trying to change the region on your main account.**
  * Once changed, some parts of the App Store interface will switch to Chinese.
  * If you ever need to switch back to your original region, the steps are identical, but you'll need to make sure you have a valid payment method or address for that specific country ready to go.
 
