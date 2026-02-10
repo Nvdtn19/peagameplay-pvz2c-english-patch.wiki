@@ -1,5 +1,6 @@
 # __PvZ 2 Chinese Version__
-**Note 1:** I'll recommend you use a screen translator like Google or [Instant Translate On Screen](https://play.google.com/store/apps/details?id=com.spaceship.screen.textcopy) so you can understand better what are you doing
+**Note 1:** I'll recommend you use a screen translator like Google or [Instant Translate On Screen](https://play.google.com/store/apps/details?id=com.spaceship.screen.textcopy) so you can understand better what are you doing.
+
 **Note 2:** If for some reason you can't download from the following links or you want to get direct APK links to the game from certain/specific app stores, join the Floral Federation server <https://discord.gg/pvz> and refer to the direct links of **@Chinese Version Update Notifier** in the **#pvz-cn-updates channel.**
 
 __**Android**__
