@@ -16,9 +16,5 @@ Do not confuse this verification process with your account information or your g
 * https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q
 * https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh
 
-If you're on iOS, refer to these articles if you encounter a problem about copying the Chinese ID to the game:
-* <https://mcmw.abilitynet.org.uk/how-to-use-text-replacement-to-save-time-and-effort-typing-in-ios-17-for-your-iphone-or-ipad>
-* <https://support.apple.com/guide/iphone/iph73b71eb/ios>
-
 * [**This isn't required but if you want to check the latest version of every store, do it here.**](https://pvz2.ditwan.cn/#/latest)
 * [**Official Webpage.**](https://game.talkweb.com.cn/)
