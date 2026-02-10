@@ -1,6 +1,7 @@
 Important Notes:
  * You cannot change your region if you have active Apple subscriptions (like Apple Music, TV+, or iCloud storage) or an active Store Credit balance. You must cancel subscriptions and spend your balance first.
  * Once changed, some parts of the App Store interface will switch to Chinese.
+ * If you have no intention for payment, you should change the region back to normal after downloading apps. If you do, it's recommend to create a seperate Apple Account for that, rather than changing the region everytime.
 
 Step 1: Open the App Store on your iPhone. Tap the User Profile icon (the blue avatar) in the top right corner of the screen.
 
