@@ -25,8 +25,7 @@ Step 6: The Chinese Terms & Conditions page will appear. Tap "Agree" in the top 
 
 ![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470760716893032448/IMG_5087.png?ex=698c7828&is=698b26a8&hm=2045f94f1eefca1d3ee92d7e78609bb58b1c8801177f36473b647f38d39b9e7a&)
 
-Step 7: Entering Billing Information
-This is the most critical step. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
+Step 7: Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
  * Payment Method: Select None (This is crucial if you do not have a Chinese payment method).
  * Billing Name: Leave as is (Your Last Name, Your First Name).
  * Billing Address:
