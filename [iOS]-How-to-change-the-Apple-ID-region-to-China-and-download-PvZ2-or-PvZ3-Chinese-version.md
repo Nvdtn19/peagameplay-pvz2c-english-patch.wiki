@@ -44,9 +44,8 @@ Once filled out, tap Next (or Done) in the top right corner.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/154313b8-bae8-4a6e-9a1a-be83e9bc9e40" />
 
-Once you're done, search "PvZ" in the App Store and download the game directly.
-
 # PvZ2 Chinese version
+App Store link: https://apps.apple.com/cn/app/植物大战僵尸2/id639516529?l=en
 
 Part 1: Setting Up Text Replacements 
 
@@ -108,6 +107,8 @@ A green pop-up titled 实名认证 will appear. This is required to play. Use th
 You should now be able to enter the game!
 
 # PvZ3 Chinese version
+App Store link: https://apps.apple.com/cn/app/植物大战僵尸3/id6742597160?l=en
+
 Step 1: On the main title screen, tap the large green button 登录 (Login/Start).
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/0f5c2084-75cf-41a0-acec-09c9761e1be2" />
