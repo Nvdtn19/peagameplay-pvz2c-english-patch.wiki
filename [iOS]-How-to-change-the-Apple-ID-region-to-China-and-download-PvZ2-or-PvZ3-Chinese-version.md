@@ -136,9 +136,26 @@ This version is more user-friendly and allows you to paste the ID directly witho
 Once submitted, you should be fully verified and able to play PvZ3C!
 
 # Notes about paying in the game
+Summary: the iOS ecosystem is the worst place to do it. Android is far more flexible for paying in the game. They often pop up a direct Alipay or WeChat Pay QR code on the screen, and given that flexible method, you can sometimes scan this QR code using your foreign-verified Alipay app (linked to your international Visa/Mastercard). While not guaranteed for all games, it has a much higher success rate than Apple's strict binding system. Also, the Chinese versions of PvZ are generous with free rewards compared to the international versions, so you can progress comfortably without paying. If you absolutely need to spend money, see below.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The current possible method of paying in the game in the iOS version are using Alipay/WeChat Pay or iTunes Chinese Gift Cards.
 
 If you absolutely need to pay in the game, never change the region of your main/personal Apple ID to China in order to pay for these games. Instead, creating a separate Apple Account and changing the App Store region of this account to China, and use it for payments. Log in to this account only in the App Store (not in iCloud Settings). This keeps your photos, messages, and backups safe on your main account while allowing you to download/paying Chinese games.
 
-* Alipay/WeChat Pay: You must have a verified passport to bind your Alipay/WeChat Pay account to your Chinese Apple ID.
+* Alipay/WeChat Pay: You must have a verified passport or a Chinese ID to bind your Alipay/WeChat Pay account to your Chinese Apple ID. Some users are also reporting that Alipay rejects bind if that account is just verified with a passport or just an international account, so your only remaining option is WeChat Pay, but it's not guaranteed to work.
 * iTunes Chinese gift cards: For years, buying a Chinese gift card from a third-party site was the standard way for foreigners to buy games in China. This method is now extremely risky and widely considered "dead" for foreign users. Even if you successfully buy a valid gift card code, Apple now often requires a verified Chinese ID and a verified Chinese phone number at the moment you try to redeem the code. You will likely be stuck with a purchased code that you cannot use, and the seller will not refund you because the code is "valid". Do not blindly buy these unless you have a Chinese citizen friend who can redeem it for you. If you cannot provide real info and have a verified Chinese phone number, your gift card is stuck and you lose that money.
