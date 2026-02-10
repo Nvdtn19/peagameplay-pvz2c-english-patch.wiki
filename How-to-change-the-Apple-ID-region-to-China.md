@@ -31,13 +31,13 @@ Step 7: Entering billing information. Fill out the form exactly as shown in the 
  * Payment Method: Select None (This is crucial if you do not have a Chinese payment method).
  * Billing Name: Leave as is (Your Last Name, Your First Name).
  * Billing Address:
-   * Street: Type "None"
+   * Street: None
    * Street (2nd line): Optional (leave blank)
    * Street (3rd line): Optional (leave blank)
-   * Postcode: Type 100000
-   * Region: Type "None"
-   * District/Province: Select Beijing (北京)
-   * Phone: Type 12345678901 (Or any 11-digit number).
+   * Postcode: 100000
+   * Region: None
+   * District/Province: Select "Beijing" (北京)
+   * Phone: 12345678901 (Or any 11-digit number).
 
 Once filled out, tap Next (or Done) in the top right corner.
 
