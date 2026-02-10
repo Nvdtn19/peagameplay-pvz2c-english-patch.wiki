@@ -134,3 +134,11 @@ This version is more user-friendly and allows you to paste the ID directly witho
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/1e69e179-49e9-43ea-9d94-f2d1f9cde628" />
 
 Once submitted, you should be fully verified and able to play PvZ3C!
+
+# Notes about paying in the game
+The current possible method of paying in the game in the iOS version are using Alipay/WeChat Pay or iTunes Chinese Gift Cards.
+
+If you absolutely need to pay in the game, never change the region of your main/personal Apple ID to China in order to pay for these games. Instead, creating a separate Apple Account and changing the App Store region of this account to China, and use it for payments. Treat this account as disposable.
+
+* Alipay/WeChat Pay: You must have a verified passport to bind your Alipay/WeChat Pay account to your Chinese Apple ID.
+* iTunes Chinese gift cards: For years, buying a Chinese gift card from a third-party site was the standard way for foreigners to buy games in China. This method is now extremely risky and widely considered "dead" for foreign users. Even if you successfully buy a valid gift card code, Apple now often requires a verified Chinese ID and a verified Chinese phone number at the moment you try to redeem the code. You will likely be stuck with a purchased code that you cannot use, and the seller will not refund you because the code is "valid". Do not blindly buy these unless you have a Chinese citizen friend who can redeem it for you. If you cannot provide real info and have a verified Chinese phone number, your gift card is stuck and you lose that money.
