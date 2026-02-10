@@ -1,3 +1,4 @@
+# Changing regions
 Important Notes:
  * You cannot change your region if you have active Apple subscriptions (like Apple Music, TV+, or iCloud storage) or an active Store Credit balance. You must cancel subscriptions and spend your balance first.
  * Once changed, some parts of the App Store interface will switch to Chinese.
