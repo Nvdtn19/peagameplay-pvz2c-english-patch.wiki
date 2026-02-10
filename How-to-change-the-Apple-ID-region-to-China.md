@@ -3,27 +3,28 @@ Important Notes:
  * Once changed, some parts of the App Store interface will switch to Chinese.
 
 Step 1: Open the App Store on your iPhone. Tap the User Profile icon (the blue avatar) in the top right corner of the screen.
-![alt](https://web.archive.org/web/20260210125843/https://cdn.discordapp.com/attachments/1049001144074125354/1470760714015608893/IMG_5082.png?ex=698c7827&is=698b26a7&hm=9eddb8683b46f5eeb6db43a79d1df4fdbdb1d71b64bd4d4c8e6a4b65280a4250&)
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b72caf9f-bd56-4eba-88b7-86988f557ec9" />
 
 Step 2: At the top of the Account menu, tap on your Name / Apple ID (e.g., the section showing your email address). You may be asked to verify your identity with Face ID or your password.
 
-![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470761580017750160/IMG_5089.png?ex=698c78f6&is=698b2776&hm=d2f04552e1fd7385afcae2232da48e15327c713ff197bb5bd3480262b97d93b4&)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/d95fa9a1-8d7c-4c94-b529-93e6430cd87c" />
 
 Step 3: On the Account Settings page, look for and tap on the option labeled "Country/Region".
 
-![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470760715047403540/IMG_5084.png?ex=698c7827&is=698b26a7&hm=26da596742334c5a982d1386aa2caf9286da6fa756a0c24582572951aca741c4&)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/6ede60cd-e10a-453f-82da-861fbdbccf59" />
 
 Step 4: Tap the blue button that says "Change Country or Region".
 
-![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470760715567632529/IMG_5085.png?ex=698c7828&is=698b26a8&hm=2195dd933afe4ca039ffe232a4a3cf11674a48d37c31f3c9f43253ac89188e0d&)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/dc426e8c-15fb-42a6-ac58-cd1f19daa922" />
 
 Step 5: Scroll down the list of countries until you find "China mainland". Tap on it to select it.
 
-![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470760716402163906/IMG_5086.png?ex=698c7828&is=698b26a8&hm=8e1668faa597bc7d06684943f88ad2619d32314c56b30a02853bbebc01ebdb8f&)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/045eaf98-3dfc-4123-9915-e395de1eb3d3" />
 
 Step 6: The Chinese Terms & Conditions page will appear. Tap "Agree" in the top right corner to proceed.
 
-![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470760716893032448/IMG_5087.png?ex=698c7828&is=698b26a8&hm=2045f94f1eefca1d3ee92d7e78609bb58b1c8801177f36473b647f38d39b9e7a&)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/a2564f5a-6a76-40e1-a943-a2dd8fb0d8a8" />
 
 Step 7: Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
  * Payment Method: Select None (This is crucial if you do not have a Chinese payment method).
@@ -39,4 +40,4 @@ Step 7: Entering billing information. Fill out the form exactly as shown in the 
 
 Once filled out, tap Next (or Done) in the top right corner.
 
-![alt](https://web.archive.org/web/20260210125536/https://cdn.discordapp.com/attachments/1049001144074125354/1470760717375504667/IMG_5088.png?ex=698c7828&is=698b26a8&hm=f1426a886838e48762e8f7b149059eea79ea3ac0ffae91592ae937520595fc41&)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/154313b8-bae8-4a6e-9a1a-be83e9bc9e40" />
