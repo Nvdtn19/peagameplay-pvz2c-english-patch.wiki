@@ -1,0 +1,111 @@
+Important Notes:
+ * You cannot change your region if you have active Apple subscriptions (like Apple Music, TV+, or iCloud storage) or an active Store Credit balance. You must cancel subscriptions and spend your balance first.
+ * Once changed, some parts of the App Store interface will switch to Chinese.
+ * If you ever need to switch back to your original region, the steps are identical, but you'll need to make sure you have a valid payment method or address for that specific country ready to go. And it's highly recommend to create a seperate Apple Account, and set the region of that specific account to China, rather than trying to change the region on your main account everytime.
+
+Step 1: Open the App Store on your iPhone. Tap the User Profile icon (the blue avatar) in the top right corner of the screen.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b72caf9f-bd56-4eba-88b7-86988f557ec9" />
+
+Step 2: At the top of the Account menu, tap on your Name / Apple ID (e.g., the section showing your email address). You may be asked to verify your identity with Face ID or your password.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/d95fa9a1-8d7c-4c94-b529-93e6430cd87c" />
+
+Step 3: On the Account Settings page, look for and tap on the option labeled "Country/Region".
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/6ede60cd-e10a-453f-82da-861fbdbccf59" />
+
+Step 4: Tap the blue button that says "Change Country or Region".
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/dc426e8c-15fb-42a6-ac58-cd1f19daa922" />
+
+Step 5: Scroll down the list of countries until you find "China mainland". Tap on it to select it.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/045eaf98-3dfc-4123-9915-e395de1eb3d3" />
+
+Step 6: The Chinese Terms & Conditions page will appear. Tap "Agree" in the top right corner to proceed.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/a2564f5a-6a76-40e1-a943-a2dd8fb0d8a8" />
+
+Step 7: Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
+ * Payment Method: Select None (This is crucial if you do not have a Chinese payment method).
+ * Billing Name: Leave as is (Your Last Name, Your First Name).
+ * Billing Address:
+   * Street: None
+   * Street (2nd line): Optional (leave blank)
+   * Street (3rd line): Optional (leave blank)
+   * Postcode: 100000
+   * Region: None
+   * District/Province: Select "Beijing" (北京)
+   * Phone: 12345678901 (Or any 11-digit number).
+
+Once filled out, tap Next (or Done) in the top right corner.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/154313b8-bae8-4a6e-9a1a-be83e9bc9e40" />
+
+Once you're done, search "PvZ" in the App Store and download the game directly.
+
+# PvZ2 Chinese version
+
+Part 1: Setting Up Text Replacements 
+Given the game won't allow you to paste the Chinese ID directly, you will need to set up the Text Replacements feature so don't have to manually type complex Chinese characters or long ID numbers later.
+
+ * Open your devive Settings app.
+ * Pull down to reveal the search bar and type "Text Replacement", or go to General > Keyboard > Text Replacement.
+ * Tap the + (Plus) icon in the top right corner, to add a new shortcut.
+ * Create Name Shortcut:
+   * Phrase: Copy and paste this Chinese name: 王天祺
+   * Shortcut: Type cnid
+   * Tap Save.
+ * Create ID Shortcut:
+   * Tap the + icon again.
+   * Phrase: Copy and paste this ID number: 339005199809123329
+   * Shortcut: Type cnidd
+   * Tap Save.
+
+Part 2: In-Game Account Binding & Verification
+
+Now launch the game and follow these steps to bind your account and verify your identity.
+
+Step 1: Open Account Binding
+On the main game screen, tap the Account Bind button (the icon with blue and orange arrows labeled 账号绑定) located on the left side.
+
+Step 2: Bind with Apple
+A menu will appear. Tap the purple button labeled 通过 Apple 登录 (Bind with Apple).
+
+Step 3: Confirm Binding
+A confirmation pop-up will appear explaining that binding saves your progress. Tap the purple 确定 (Confirm) button on the left.
+
+If you want to import (transfer) your progress from another device, tap the button labeled 账号转移 (Account Transfer), tap the green button on the right with the Apple icon to sync your progress, but note that you can't have your progress in both of two devices at the same time. 
+
+Step 5: Start the Game
+Once logged in, tap the large purple button 开始游戏 (Start Game) in the center of the screen.
+
+Step 6: Real-Name Verification
+A green pop-up titled 实名认证 will appear. This is required to play. Use the shortcuts you created in Part 1:
+ * Name Field (姓名): Tap the box, type cnid on your keyboard, and press Space. It will automatically change to 王天祺.
+ * ID Field (身份证号): Tap the box, type cnidd, and press Space. It will automatically fill in the long ID number.
+ * Submit: Tap the green button 认证 (Verify) to finish.
+
+You should now be able to enter the game!
+
+# PvZ3 Chinese version
+This version is more user-friendly and allows you to paste the ID directly without needing the text replacement trick (though if you already set up the shortcuts, they will still work here too).
+
+Step 1: Enter the Game
+On the main title screen, tap the large green button 登录 (Login/Start).
+
+Step 2: Initial Login
+On the login screen showing the "Mobile Login" pop-up:
+ * Check the Box: Tap the small checkbox next to the agreement text (Terms of Service/Privacy Policy) at the bottom.
+ * Select Apple Login: Tap the Apple icon labeled "apple" to sign in with your Apple ID.
+
+Step 3: Verification Prompt
+A "Game Health Warning" pop-up will appear stating that real-name verification is required. Tap the orange button 前往认证 (Go to Verify).
+
+Step 4: Real-Name Verification
+You will see a simple white pop-up with two grey input fields. You can use the same credentials as before:
+ * Name (姓名): Paste or type the name: 王天祺
+ * ID (身份证): Paste or type the ID number: 339005199809123329
+ * Submit: Tap the grey bar at the bottom labeled 提交 (Submit).
+Once submitted, you should be fully verified and able to play PvZ 3!
