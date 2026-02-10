@@ -123,6 +123,7 @@ Step 3: A "Game Health Warning" pop-up will appear stating that real-name verifi
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/c7856261-79eb-4945-a33e-e7e2d8791216" />
 
 Step 4: Real-Name Verification
+
 You will see a simple white pop-up with two grey input fields. You can use the same credentials as before:
  * Name (姓名): Paste or type the name: 王天祺
  * ID (身份证): Paste or type the ID number: 339005199809123329
