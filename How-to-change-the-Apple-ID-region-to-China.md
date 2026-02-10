@@ -39,4 +39,4 @@ Step 7: Entering billing information. Fill out the form exactly as shown in the 
 
 Once filled out, tap Next (or Done) in the top right corner.
 
-![alt](https://cdn.discordapp.com/attachments/1049001144074125354/1470760717375504667/IMG_5088.png?ex=698c7828&is=698b26a8&hm=f1426a886838e48762e8f7b149059eea79ea3ac0ffae91592ae937520595fc41&)
+![alt](https://web.archive.org/web/20260210125536/https://cdn.discordapp.com/attachments/1049001144074125354/1470760717375504667/IMG_5088.png?ex=698c7828&is=698b26a8&hm=f1426a886838e48762e8f7b149059eea79ea3ac0ffae91592ae937520595fc41&)
