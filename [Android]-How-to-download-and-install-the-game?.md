@@ -18,5 +18,6 @@ Do not confuse this verification process with your account information or your g
 * https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh
 * https://1drv.ms/x/c/63e14c4b80d66ab8/IQCZRgGrRstaRaXf5nauO_j6AS-chlP9HOZg0aV4KmAM_wE?e=nipfIe
 
+## Other info
 * [**This isn't required but if you want to check the latest version of every store, do it here.**](https://pvz2.ditwan.cn/#/latest)
 * [**Official Webpage.**](https://game.talkweb.com.cn/)
