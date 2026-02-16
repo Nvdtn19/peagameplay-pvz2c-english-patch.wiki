@@ -70,7 +70,10 @@ Given the game won't allow you to paste the Chinese ID directly, you will need t
    * Shortcut: Type cnidd
    * Tap Save.
 
-Alternatives, you can get another Chinese ID from these documentation: https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q (Excel) or https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh (Word)
+Alternatives, you can get another Chinese ID from these documentation:
+* https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q (Excel)
+* https://1drv.ms/x/c/63e14c4b80d66ab8/IQCZRgGrRstaRaXf5nauO_j6AS-chlP9HOZg0aV4KmAM_wE?e=nipfIe (Excel)
+* https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh (Word)
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/79845379-5da4-4bdb-bb6b-3c5b53ea9f8f" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/242597cb-e5e3-4ce3-b1f8-3c5f0fa6748a" />
@@ -132,7 +135,10 @@ You will see a simple white pop-up with two grey input fields. You can use the s
  * ID (身份证): Paste or type the ID number: 339005199809123329
  * Submit: Tap the grey bar at the bottom labeled 提交 (Submit).
 
-Alternatives, you can get another Chinese ID from these documentation: https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q (Excel) or https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh (Word)
+Alternatives, you can get another Chinese ID from these documentation:
+* https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q (Excel)
+* https://1drv.ms/x/c/63e14c4b80d66ab8/IQCZRgGrRstaRaXf5nauO_j6AS-chlP9HOZg0aV4KmAM_wE?e=nipfIe (Excel)
+* https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh (Word)
 
 This version is more user-friendly and allows you to paste the ID directly without needing the text replacement trick (though if you already set up the shortcuts, they will still work here too).
 
