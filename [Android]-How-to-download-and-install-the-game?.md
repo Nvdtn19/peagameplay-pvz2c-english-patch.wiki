@@ -16,6 +16,7 @@ Some version might requires Chinese ID verification. If the game prompt you to v
 Do not confuse this verification process with your account information or your game progress, these things is entirely different from ID verification.
 * https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q
 * https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh
+* https://1drv.ms/x/c/63e14c4b80d66ab8/IQCZRgGrRstaRaXf5nauO_j6AS-chlP9HOZg0aV4KmAM_wE?e=nipfIe
 
 * [**This isn't required but if you want to check the latest version of every store, do it here.**](https://pvz2.ditwan.cn/#/latest)
 * [**Official Webpage.**](https://game.talkweb.com.cn/)
