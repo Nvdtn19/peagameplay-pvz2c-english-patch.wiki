@@ -35,8 +35,8 @@ Some version might requires Chinese ID verification. If the game prompt you to v
 
 Do not confuse this verification process with your account information or your game progress, these things is entirely different from ID verification.
 
-* [Link 1](https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q) ([alternative link](https://docs.google.com/spreadsheets/u/0/d/1bmXHa0zeUf9yFkIAHJSAIUmVwFmXZ7sPiCn9wKtC7eo/htmlview))
-* [Link 2](https://pastebin.com/PB1SBcMi) ([alternative link](https://web.archive.org/web/20260225085119/https://pastebin.com/PB1SBcMi))
+* [ID list 1](https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q) ([alternative link](https://docs.google.com/spreadsheets/u/0/d/1bmXHa0zeUf9yFkIAHJSAIUmVwFmXZ7sPiCn9wKtC7eo/htmlview))
+* [ID list 2](https://pastebin.com/PB1SBcMi) ([alternative link](https://web.archive.org/web/20260225085119/https://pastebin.com/PB1SBcMi))
 
 # OTHER RESOURCES
 * Use a screen translator like Google or [Instant Translate On Screen](<https://play.google.com/store/apps/details?id=com.spaceship.screen.textcopy>) so you can understand better what are you doing.
