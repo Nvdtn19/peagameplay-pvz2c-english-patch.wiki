@@ -43,5 +43,5 @@ Do not confuse this verification process with your account information or your g
 * [Link 2](https://pastebin.com/PB1SBcMi) ([alternative link](https://web.archive.org/web/20260225085119/https://pastebin.com/PB1SBcMi))
 
 # OTHER RESOURCES
-* [Official website](https://game.talkweb.com.cn) for PvZ2 Chinese
+* Official website for [PvZ2 Chinese](https://game.talkweb.com.cn) and [PvZ3 Chinese](https://pvz3.mengxingstar.com/home)
 * [Update check](https://pvz2.ditwan.cn/#/latest) for PvZ2 Chinese
