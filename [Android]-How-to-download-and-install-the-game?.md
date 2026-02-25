@@ -1,9 +1,7 @@
 # __PLANTS VS ZOMBIES 2 CHINESE__
-**Note 1:** Use a screen translator like Google or [Instant Translate On Screen](https://play.google.com/store/apps/details?id=com.spaceship.screen.textcopy) so you can understand better what are you doing.
+**Note 1:** The method to get the game that is **easiest for foreigners** are **bold**; otherwise are complicated one, which is not recommended to try unless you completely aware of restrictions.
 
-**Note 2:** The method to get the game that is **easiest for foreigners** are **bold**; otherwise are complicated one, which is not recommended to try unless you completely aware of restrictions.
-
-**Note 3:** If you can't download from the following links or want to get direct APK links from specific app stores, join the [Plants vs Zombies Discord server](https://discord.gg/pvz) and refer to the direct links of **@Chinese Version Update Notifier** in **#pvz-cn-updates**, or the mirror APK download link below.
+**Note 2:** If you can't download from the following links or want to get direct APK links from specific app stores, join the [Plants vs Zombies Discord server](https://discord.gg/pvz) and refer to the direct links of **@Chinese Version Update Notifier** in **#pvz-cn-updates**, or the mirror APK download link below.
 
 * **Android:**
   * **[Lenovo version](<https://3g.lenovomm.com/w3g/yydownload/com.popcap.pvz2cthdlx/17071>) ([tutorial video](https://youtu.be/bfxErjhg9eM) - Requires an email and a CN ID, have flexible ID verification system)**
@@ -17,11 +15,9 @@
 
 # __PLANTS VS. ZOMBIES 3 CHINESE__
 
-**Note 1:** Use a screen translator like Google or [Instant Translate On Screen](<https://play.google.com/store/apps/details?id=com.spaceship.screen.textcopy>) so you can understand better what are you doing.
+**Note 1:** The method to get the game that is **easiest for foreigners** are **bold**; otherwise are complicated one, which is not recommended to try unless you completely aware of restrictions.
 
-**Note 2:** The method to get the game that is **easiest for foreigners** are **bold**; otherwise are complicated one, which is not recommended to try unless you completely aware of restrictions.
-
-**Note 3:** If you can't download from the following links or want to get direct APK links from specific app stores, join the [Plants vs Zombies Discord server](https://discord.gg/pvz) and refer to the direct links of **@Chinese Version Update Notifier** in **#pvz-cn-updates**, or the mirror APK download link below.
+**Note 2:** If you can't download from the following links or want to get direct APK links from specific app stores, join the [Plants vs Zombies Discord server](https://discord.gg/pvz) and refer to the direct links of **@Chinese Version Update Notifier** in **#pvz-cn-updates**, or the mirror APK download link below.
 
 * **Android:**
   * [**Huawei version**](<https://youtu.be/1TgxPG5IP_w>) (**Requires old HMS Core, email & phone number. CN ID isn't required**)
@@ -43,5 +39,7 @@ Do not confuse this verification process with your account information or your g
 * [Link 2](https://pastebin.com/PB1SBcMi) ([alternative link](https://web.archive.org/web/20260225085119/https://pastebin.com/PB1SBcMi))
 
 # OTHER RESOURCES
+* Use a screen translator like Google or [Instant Translate On Screen](<https://play.google.com/store/apps/details?id=com.spaceship.screen.textcopy>) so you can understand better what are you doing.
+* [Android emulator list](https://platinmods.com/threads/list-of-x86-android-emulators-for-pc.40529/) (If you use BlueStacks to play the game, it's recommended to play in Android 9 64-bit instances)
 * Official website for [PvZ2 Chinese](https://game.talkweb.com.cn) and [PvZ3 Chinese](https://pvz3.mengxingstar.com/home)
 * [Update check](https://pvz2.ditwan.cn/#/latest) for PvZ2 Chinese
