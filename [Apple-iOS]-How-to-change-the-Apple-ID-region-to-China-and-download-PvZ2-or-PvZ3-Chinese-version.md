@@ -71,9 +71,8 @@ Given the game won't allow you to paste the Chinese ID directly, you will need t
    * Tap Save.
 
 Alternatives, you can get another Chinese ID from these documentation:
-* https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q (Excel)
-* https://1drv.ms/x/c/63e14c4b80d66ab8/IQCZRgGrRstaRaXf5nauO_j6AS-chlP9HOZg0aV4KmAM_wE?e=nipfIe (Excel)
-* https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh (Word)
+* [Link 1](https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q) ([alternative link](https://docs.google.com/spreadsheets/u/0/d/1bmXHa0zeUf9yFkIAHJSAIUmVwFmXZ7sPiCn9wKtC7eo/htmlview))
+* [Link 2](https://pastebin.com/PB1SBcMi) ([alternative link](https://web.archive.org/web/20260225085119/https://pastebin.com/PB1SBcMi))
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/79845379-5da4-4bdb-bb6b-3c5b53ea9f8f" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/242597cb-e5e3-4ce3-b1f8-3c5f0fa6748a" />
@@ -136,9 +135,8 @@ You will see a simple white pop-up with two grey input fields. You can use the s
  * Submit: Tap the grey bar at the bottom labeled 提交 (Submit).
 
 Alternatives, you can get another Chinese ID from these documentation:
-* https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q (Excel)
-* https://1drv.ms/x/c/63e14c4b80d66ab8/IQCZRgGrRstaRaXf5nauO_j6AS-chlP9HOZg0aV4KmAM_wE?e=nipfIe (Excel)
-* https://1drv.ms/w/c/63e14c4b80d66ab8/EbuebUugEMhDsy_JXMtaZrUBKAJ8qtoCJv8VruQ5ePCtMA?e=XUdPqh (Word)
+* [Link 1](https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q) ([alternative link](https://docs.google.com/spreadsheets/u/0/d/1bmXHa0zeUf9yFkIAHJSAIUmVwFmXZ7sPiCn9wKtC7eo/htmlview))
+* [Link 2](https://pastebin.com/PB1SBcMi) ([alternative link](https://web.archive.org/web/20260225085119/https://pastebin.com/PB1SBcMi))
 
 This version is more user-friendly and allows you to paste the ID directly without needing the text replacement trick (though if you already set up the shortcuts, they will still work here too).
 
@@ -147,11 +145,11 @@ This version is more user-friendly and allows you to paste the ID directly witho
 Once submitted, you should be fully verified and able to play PvZ3C!
 
 # Notes about paying in the game
-**Summary: the iOS ecosystem is the worst place to do it. Android is far more flexible for paying in the game. They often pop up a direct Alipay or WeChat Pay QR code on the screen, and given that flexible method, you can sometimes scan this QR code using your foreign-verified Alipay app (linked to your international Visa/Mastercard). While not guaranteed for all games, it has a much higher success rate than Apple's strict binding system. Also, the Chinese versions of PvZ are generous with free rewards compared to the international versions, so you can progress comfortably without paying. If you absolutely need to spend money, see below.**
+**Summary: the iOS ecosystem is the hardest place to do it. Android is far more flexible for paying in the game. They often pop up a direct Alipay or WeChat Pay QR code on the screen, and given that flexible method, you can sometimes scan this QR code using your foreign-verified Alipay app (linked to your international Visa/Mastercard). While not guaranteed for all games, it has a much higher success rate than Apple's strict binding system. Also, the Chinese versions of PvZ are generous with free rewards compared to the international versions, so you can progress comfortably without paying. If you absolutely need to spend money, see below.**
 
 The current possible method of paying in the game in the iOS version are using Alipay/WeChat Pay or iTunes Chinese Gift Cards.
 
 If you absolutely need to pay in the game, never change the region of your main/personal Apple ID to China in order to pay for these games. Instead, creating a separate Apple Account and changing the App Store region of this account to China, and use it for payments. Log in to this account only in the App Store (not in iCloud Settings). This keeps your photos, messages, and backups safe on your main account while allowing you to download/paying Chinese games.
 
-* Alipay/WeChat Pay: You must have a verified passport or a Chinese ID to bind your Alipay/WeChat Pay account to your Chinese Apple ID. Some users are also reporting that Alipay will rejects binding if your account is just verified with a passport or not a Chinese account, so your only remaining option is WeChat Pay, but it's not guaranteed to work.
-* iTunes Chinese gift cards: For years, buying a Chinese gift card from a third-party site was the standard way for foreigners to buy games in China. This method is now extremely risky and widely considered "dead" for foreign users. Even if you successfully buy a valid gift card code, Apple now often requires a verified Chinese ID and a verified Chinese phone number at the moment you try to redeem the code. You will likely be stuck with a purchased code that you cannot use, and the seller will not refund you because the code is "valid". Do not blindly buy these unless you have a Chinese citizen friend who can redeem it for you. If you cannot provide real info and have a verified Chinese phone number, your gift card is stuck and you lose that money.
+* Alipay/WeChat Pay: You must have a verified passport or a Chinese ID to bind your Alipay/WeChat Pay account to your Chinese Apple ID. 
+* iTunes Chinese gift cards: For years, buying a Chinese gift card from a third-party site was the standard way for foreigners to buy games in China. This method is now have restrictions and is not easy anymore. Even if you successfully buy a valid gift card code, Apple now often requires a verified Chinese ID and a verified Chinese phone number at the moment you try to redeem the code. You will likely be stuck with a purchased code that you cannot use. Do not blindly buy these unless you have a Chinese citizen friend who can provide you their info and redeem it for you, or you already bought/had an account that have all these information verified.
