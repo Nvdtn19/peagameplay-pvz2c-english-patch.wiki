@@ -34,7 +34,7 @@
 * **Apple iOS:**
   * Refer to [this documentation](<https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version>) in order to download the game.
 
-## CHINESE ID VERIFICATION
+# CHINESE ID VERIFICATION
 Some version might requires Chinese ID verification. If the game prompt you to verify, you can use Name and ID from these documentations. If an ID doesn't works, please recheck between the documentation and in-game, it's likely that you have wrongly entered it. If you double-checked and the game still rejects, it might be because the ID are already taken, try another one.
 
 Do not confuse this verification process with your account information or your game progress, these things is entirely different from ID verification.
@@ -42,6 +42,6 @@ Do not confuse this verification process with your account information or your g
 * [Link 1](https://1drv.ms/x/c/63e14c4b80d66ab8/Ebhq1oBLTOEggGOPAAAAAAAB89n1-21vcmrqwOesWPRz4Q) ([alternative link](https://docs.google.com/spreadsheets/u/0/d/1bmXHa0zeUf9yFkIAHJSAIUmVwFmXZ7sPiCn9wKtC7eo/htmlview))
 * [Link 2](https://pastebin.com/PB1SBcMi) ([alternative link](https://web.archive.org/web/20260225085119/https://pastebin.com/PB1SBcMi))
 
-## OTHER RESOURCES
+# OTHER RESOURCES
 * [Official website](https://game.talkweb.com.cn) for PvZ2 Chinese
 * [Update check](https://pvz2.ditwan.cn/#/latest) for PvZ2 Chinese
