@@ -16,7 +16,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Huawei || Unknown || Unknown || Unknown
 |-
-| Bilibili || Unknown || Unknown || Unknown
+| Bilibili || Unknown || Unknown || PayPal
 |-
 | Xiaomi || Yes || Unknown || Unknown
 |-
