@@ -9,21 +9,19 @@
 | colspan="2" style="text-align:center;" | Via Chinese bank only 
 | Douyin Pay (via Chinese bank only), iTunes Chinese Gift Card (requires a CN ID + phone number)
 |-
-| 360 || None || None || None
+| 360 || Unknown || Unknown || Unknown
 |-
-| 4399 || None || None || None
+| 4399 || Unknown || Unknown || Unknown
 |-
-| Huawei || None || None || None
+| Huawei || Unknown || Unknown || Unknown
 |-
-| Bilibili || None || None || None
+| Bilibili || Unknown || Unknown || Unknown
 |-
-| Xiaomi || None || None || None
+| Xiaomi || Yes, even with international card || Unknown || Unknown
 |-
-| Lenovo || None || None || None
+| Lenovo || Yes, even with international card || Unknown || Via Chinese bank card
 |-
-| Tencent || None || None || None
-|-
-| Tencent My App (PC) || None || None || None
+| Tencent || Unknown || Unknown || Unknown
 |-
 | Vivo || None || None || None
 |}
@@ -33,17 +31,17 @@
 {| class="wikitable sortable"
 ! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
 |-
-| Miniwan || None || None || None
+| Miniwan || Unknown || Unknown || Unknown
 |-
-| iOS || None || None || None
+| iOS
+| colspan="2" style="text-align:center;" | Via Chinese bank only 
+| Douyin Pay (via Chinese bank only), iTunes Chinese Gift Card (requires a CN ID + phone number)
 |-
-| Huawei || None || None || None
+| Huawei || Unknown || Unknown || Unknown
 |-
-| Xiaomi || None || None || None
+| Xiaomi || Yes, via app || Unknown || Unknown
 |-
-| Tencent || None || None || None
+| Tencent/Tencent MyApp || Unknown || Unknown || Unknown
 |-
-| Tencent My App (PC) || None || None || None
-|-
-| Vivo || None || None || None
+| Vivo || Unknown || Unknown || Unknown
 |}
