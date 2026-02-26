@@ -1,7 +1,6 @@
 == Plants vs Zombies 2 Chinese ==
 
 {| class="wikitable sortable"
-|+ Plants vs Zombies 2 Chinese
 ! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
 |-
 | Talkweb || Via balance and Chinese bank only || Unknown || No
@@ -32,7 +31,6 @@
 == Plants vs Zombies 3 Chinese ==
 
 {| class="wikitable sortable"
-|+ Plants vs Zombies 3 Chinese
 ! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
 |-
 | Miniwan || None || None || None
