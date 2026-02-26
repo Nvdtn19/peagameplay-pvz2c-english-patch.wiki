@@ -24,7 +24,9 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Tencent || Only possible via current balance || Unknown || Unknown
 |-
-| Vivo || None || None || None
+| Vivo || Unknown || Unknown || Unknown
+|-
+| Oppo || Unknown || Unknown || Unknown
 |}
 
 == Plants vs Zombies 3 Chinese ==
@@ -45,4 +47,6 @@ Note: The content in the table are only applies to foreign players.
 | Tencent/Tencent MyApp || Only possible via current balance || Unknown || Unknown
 |-
 | Vivo || Unknown || Unknown || Unknown
+|-
+| Oppo || Unknown || Unknown || Unknown
 |}
