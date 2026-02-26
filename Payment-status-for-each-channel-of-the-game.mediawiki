@@ -4,7 +4,7 @@ Note: The content in the table are only applies to foreign players.
 {| class="wikitable sortable"
 ! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
 |-
-| Talkweb || Via balance only || Unknown || No
+| Talkweb || Only possible via balance || Unknown || No
 |-
 | iOS 
 | colspan="2" style="text-align:center;" | Via Chinese bank only 
@@ -40,7 +40,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Huawei || Unknown || Unknown || Unknown
 |-
-| Xiaomi || Yes, even with international card || Unknown || Unknown
+| Xiaomi || Yes || Unknown || Unknown
 |-
 | Tencent/Tencent MyApp || Unknown || Unknown || Unknown
 |-
