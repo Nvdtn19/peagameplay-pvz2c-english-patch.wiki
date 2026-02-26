@@ -2,7 +2,7 @@ Note: The content in the table are only applies to foreign players.
 
 == Plants vs Zombies 2 Chinese ==
 {| class="wikitable sortable"
-! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
+! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
 | Talkweb || Only possible via current balance || Unknown || No
 |-
@@ -20,7 +20,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Xiaomi || Yes || Unknown || Unknown
 |-
-| Lenovo || Yes || Unknown || Via Chinese bank card
+| Lenovo || Yes || Unknown || No
 |-
 | Tencent || Only possible via current balance || Unknown || Unknown
 |-
@@ -32,7 +32,7 @@ Note: The content in the table are only applies to foreign players.
 == Plants vs Zombies 3 Chinese ==
 
 {| class="wikitable sortable"
-! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
+! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
 | Miniwan || Unknown || Unknown || Unknown
 |-
