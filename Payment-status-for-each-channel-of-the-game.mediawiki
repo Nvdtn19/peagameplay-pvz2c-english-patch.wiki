@@ -8,7 +8,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | iOS 
 | colspan="2" style="text-align:center;" | Via Chinese bank only 
-| iTunes Chinese Gift Card [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game tutorial])
+| [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
 | 360 || Unknown || Unknown || Unknown
 |-
@@ -36,7 +36,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | iOS
 | colspan="2" style="text-align:center;" | Via Chinese bank only 
-| iTunes Chinese Gift Card [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game tutorial])
+| [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
 | Huawei || Unknown || Unknown || Unknown
 |-
