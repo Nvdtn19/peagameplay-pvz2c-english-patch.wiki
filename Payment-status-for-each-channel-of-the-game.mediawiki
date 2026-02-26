@@ -1,13 +1,14 @@
-== Plants vs Zombies 2 Chinese ==
+Note: The content in the table are only applies to foreign players.
 
+== Plants vs Zombies 2 Chinese ==
 {| class="wikitable sortable"
 ! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
 |-
-| Talkweb || Via balance and Chinese bank only || Unknown || No
+| Talkweb || Via balance only || Unknown || No
 |-
 | iOS 
 | colspan="2" style="text-align:center;" | Via Chinese bank only 
-| Douyin Pay (via Chinese bank only), iTunes Chinese Gift Card (requires a CN ID + phone number)
+| Douyin Pay (via Chinese bank only), iTunes Chinese Gift Card (requires a CN ID + phone number, see [tutorial](https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game))
 |-
 | 360 || Unknown || Unknown || Unknown
 |-
@@ -35,7 +36,7 @@
 |-
 | iOS
 | colspan="2" style="text-align:center;" | Via Chinese bank only 
-| Douyin Pay (via Chinese bank only), iTunes Chinese Gift Card (requires a CN ID + phone number)
+| Douyin Pay (via Chinese bank only), iTunes Chinese Gift Card (requires a CN ID + phone number, see [tutorial](https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game))
 |-
 | Huawei || Unknown || Unknown || Unknown
 |-
