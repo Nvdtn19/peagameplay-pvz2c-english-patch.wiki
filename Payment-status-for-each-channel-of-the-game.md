@@ -2,8 +2,8 @@
 
 | Channel/Platform | Alipay | WeChat Pay | Other payment method |
 |---|---|---|---|
-| Talkweb Android | None | None | None |
-| Talkweb iOS | None | None | None |
+| Talkweb | None | None | None |
+| iOS | None | None | None |
 | 360 | None | None | None |
 | 4399 | None | None | None |
 | Huawei | None | None | None |
@@ -18,8 +18,8 @@
 
 | Channel/Platform | Alipay | WeChat Pay | Other payment method |
 |---|---|---|---|
-| Miniwan Android | None | None | None |
-| Miniwan iOS | None | None | None |
+| Miniwan | None | None | None |
+| iOS | None | None | None |
 | Huawei | None | None | None |
 | Xiaomi | None | None | None |
 | Tencent | None | None | None |
