@@ -156,7 +156,7 @@ How it works:
  * When placing an order, you must provide your Chinese Apple ID and password to the service.
  * The OBTGAME team will log into your Apple ID to proceed with the verification.
  * If the system requests a security verification code (during login), you must provide it to them via email or their Telegram account.
- * Once verification is bypassed, your account's "redeem" feature will be activated.
+ * Once verification is bypassed, your account's "redeem" feature will be activated, and then you can buy the iTunes Chinese gift cards via a third-party service, then you can top up in the game.
 
 Important Notes:
 
