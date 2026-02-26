@@ -20,7 +20,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Xiaomi || Yes || Unknown || Unknown
 |-
-| Lenovo || Yes, even with international card || Unknown || Via Chinese bank card
+| Lenovo || Yes || Unknown || Via Chinese bank card
 |-
 | Tencent || Unknown || Unknown || Unknown
 |-
