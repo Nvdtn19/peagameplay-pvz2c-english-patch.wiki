@@ -18,7 +18,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Bilibili || Unknown || Unknown || Unknown
 |-
-| Xiaomi || Yes, even with international card || Unknown || Unknown
+| Xiaomi || Yes || Unknown || Unknown
 |-
 | Lenovo || Yes, even with international card || Unknown || Via Chinese bank card
 |-
