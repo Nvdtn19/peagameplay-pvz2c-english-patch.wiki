@@ -39,7 +39,7 @@
 |-
 | Huawei || Unknown || Unknown || Unknown
 |-
-| Xiaomi || Yes, via app || Unknown || Unknown
+| Xiaomi || Yes, even with international card || Unknown || Unknown
 |-
 | Tencent/Tencent MyApp || Unknown || Unknown || Unknown
 |-
