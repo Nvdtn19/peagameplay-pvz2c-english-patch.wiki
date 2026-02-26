@@ -4,7 +4,7 @@ Note: The content in the table are only applies to foreign players.
 {| class="wikitable sortable"
 ! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
 |-
-| Talkweb || Only possible via balance || Unknown || No
+| Talkweb || Only possible via current balance || Unknown || No
 |-
 | iOS 
 | colspan="2" style="text-align:center;" | Via Chinese bank only 
@@ -22,7 +22,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Lenovo || Yes || Unknown || Via Chinese bank card
 |-
-| Tencent || Unknown || Unknown || Unknown
+| Tencent || Only possible via current balance || Unknown || Unknown
 |-
 | Vivo || None || None || None
 |}
@@ -42,7 +42,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Xiaomi || Yes || Unknown || Unknown
 |-
-| Tencent/Tencent MyApp || Unknown || Unknown || Unknown
+| Tencent/Tencent MyApp || Only possible via current balance || Unknown || Unknown
 |-
 | Vivo || Unknown || Unknown || Unknown
 |}
