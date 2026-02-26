@@ -1,0 +1,51 @@
+== Plants vs Zombies 2 Chinese ==
+
+{| class="wikitable sortable"
+|+ Plants vs Zombies 2 Chinese
+! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
+|-
+| Talkweb || Via balance and Chinese bank only || Unknown || No
+|-
+| iOS 
+| colspan="2" style="text-align:center;" | Via Chinese bank only 
+| Douyin Pay (via Chinese bank only), iTunes Chinese Gift Card (requires a CN ID + phone number)
+|-
+| 360 || None || None || None
+|-
+| 4399 || None || None || None
+|-
+| Huawei || None || None || None
+|-
+| Bilibili || None || None || None
+|-
+| Xiaomi || None || None || None
+|-
+| Lenovo || None || None || None
+|-
+| Tencent || None || None || None
+|-
+| Tencent My App (PC) || None || None || None
+|-
+| Vivo || None || None || None
+|}
+
+== Plants vs Zombies 3 Chinese ==
+
+{| class="wikitable sortable"
+|+ Plants vs Zombies 3 Chinese
+! Channel/Platform !! Alipay !! WeChat Pay !! Other payment method
+|-
+| Miniwan || None || None || None
+|-
+| iOS || None || None || None
+|-
+| Huawei || None || None || None
+|-
+| Xiaomi || None || None || None
+|-
+| Tencent || None || None || None
+|-
+| Tencent My App (PC) || None || None || None
+|-
+| Vivo || None || None || None
+|}
