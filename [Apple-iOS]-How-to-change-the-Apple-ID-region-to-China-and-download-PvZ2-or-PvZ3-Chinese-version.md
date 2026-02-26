@@ -145,9 +145,20 @@ This version is more user-friendly and allows you to paste the ID directly witho
 Once submitted, you should be fully verified and able to play PvZ3C!
 
 # Notes about paying in the game
-The Chinese versions of PvZ are generous with free rewards compared to the international versions, so you can progress comfortably without paying.
+Chinese versions of PvZ offer plenty of free rewards, making top-ups largely unnecessary compared to the international version. However, if you must top up:
+ * Account Management: Absolutely do not change your primary Apple ID region to China. Instead, create a brand-new Apple ID dedicated to the China region and sign in only through the App Store (do not sign into iCloud). This ensures the safety of your photos, messages, and backups on your main account.
+ * Payment via Alipay/WeChat Pay/Douyin Pay: This method requires a verified Passport or Chinese ID card, along with a linked local bank card. This is nearly impossible for foreigners.
+ * Payment via China iTunes Gift Cards: This is currently the possible method for payments in the game for foreigners, but when redeeming codes, the system requires verification using a Chinese ID and a real Chinese phone number at the time of entry (virtual numbers are not accepted).
 
-But if you absolutely need to spend money in the game, never change the region of your main Apple ID to China in order to pay for these games. Instead, creating a separate Apple Account and changing the App Store region of this account to China, and use it for payments. Log in to this account only in the App Store (not in iCloud Settings). This keeps your photos, messages, and backups safe on your main account while allowing you to download/paying Chinese games.
+If you choose the iTunes Gift Card method but lack Chinese verification info, you can use a middleman service. In this post, I suggest using ["Activate Chinese Apple ID Redeem Feature" service on the OBTGAME website](https://www.obtgame.com/verify-activate-china-apple-id-redeem-feature.html?p=3). This service helps bypass the step so you can top up. The cost for this service is $12.99.
 
-* Alipay/WeChat Pay: You must have a verified passport or a Chinese ID, and even a Chinese bank account linked to bind your Alipay/WeChat Pay account to your Chinese Apple ID. This method is considered impossible for foreigners.
-* iTunes Chinese gift cards: This method will requires a verified Chinese ID and a verified Chinese phone number at the moment you try to redeem the card, and it can't be a fake/virtual one. If you must use this method,...
+How it works:
+ * When placing an order, you must provide your Chinese Apple ID and password to the service.
+ * The OBTGAME team will log into your Apple ID to proceed with the verification.
+ * If the system requests a security verification code (during login), you must provide it to them via email or their Telegram account.
+ * Once verification is bypassed, your account's "redeem" feature will be activated.
+
+Important Notes:
+
+ * This is a one-time activation; once completed, you can use China iTunes gift card codes normally.
+ * You must use a separate Chinese Apple ID as mentioned above. If you switch the account region back to your home country, Apple will require you to reactivate the verification from scratch.
