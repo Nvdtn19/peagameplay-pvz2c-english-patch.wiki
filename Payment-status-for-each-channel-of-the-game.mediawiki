@@ -7,11 +7,11 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
 | iOS
-| colspan="2" | No***
-| Douyin Pay*** <br> [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
+| colspan="2" | No<sup>(--)</sup>
+| Douyin Pay<sup>(--)</sup> <br> [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Talkweb
-| No**
+| Partly**
 | rowspan="10" | Unknown
 | 
 |-
@@ -24,11 +24,11 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | Unknown
 |-
 | Huawei
-| No***
-| Unknown
+| No<sup>(-)</sup>
+| 
 |-
 | Bilibili
-| No**
+| Partly**
 | PayPal*
 |-
 | Xiaomi
@@ -40,7 +40,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | Tencent
-| No**
+| Partly**
 | 
 |-
 | Vivo
@@ -54,7 +54,8 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 
 <nowiki>*</nowiki> Possible via international cards <br>
 <nowiki>**</nowiki> Only possible via current account balance or via a tour card, but not possible via a non-Chinese Visa/MasterCard card <br>
-<nowiki>***</nowiki> Only possible with a China inland bank or a China region account
+<nowiki>(-)</nowiki> Requires a China region account in order to pay <br>
+<nowiki>(--)</nowiki> Requires either a China inland bank or a China region account in order to pay
 
 == Plants vs Zombies 3 Chinese ==
 
@@ -62,8 +63,8 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
 | iOS
-| colspan="2" | No***
-| Douyin Pay*** <br> [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
+| colspan="2" | No<sup>(--)</sup>
+| Douyin Pay<sup>(--)</sup> <br> [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Miniwan
 | Unknown
@@ -71,7 +72,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | Unknown
 |-
 | Huawei
-| No***
+| No<sup>(-)</sup>
 | Unknown
 |-
 | Xiaomi
@@ -79,7 +80,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | Tencent/Tencent MyApp
-| No**
+| Partly**
 | 
 |-
 | Vivo
@@ -93,4 +94,5 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 
 <nowiki>*</nowiki> Possible via international cards <br>
 <nowiki>**</nowiki> Only possible via current account balance or via a tour card, but not possible via a non-Chinese Visa/MasterCard card <br>
-<nowiki>***</nowiki> Only possible with a China inland bank or a China region account
+<nowiki>(-)</nowiki> Requires a China region account in order to pay <br>
+<nowiki>(--)</nowiki> Requires either a China inland bank or a China region account in order to pay
