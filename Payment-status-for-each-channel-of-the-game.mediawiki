@@ -4,13 +4,13 @@ Note: The content in the table are only applies to foreign players.
 {| class="wikitable sortable"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
-| Talkweb || Only possible via current balance || Unknown || No
+| Talkweb || No** || Unknown || No
 |-
 | iOS 
 | colspan="2" style="text-align:center;" | Only possible with Chinese bank or a China region account
 | [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
-| 360 || Unknown || Unknown || Unknown
+| 360 || Yes* || Unknown || Unknown
 |-
 | 4399 || Unknown || Unknown || Unknown
 |-
@@ -18,16 +18,18 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Bilibili || Unknown || Unknown || PayPal
 |-
-| Xiaomi || Yes || Unknown || Unknown
+| Xiaomi || Yes* || Unknown || Unknown
 |-
-| Lenovo || Yes || Unknown || No
+| Lenovo || Yes* || Unknown || No
 |-
-| Tencent || Only possible via current balance || Unknown || Unknown
+| Tencent || No** || Unknown || Unknown
 |-
 | Vivo || Unknown || Unknown || Unknown
 |-
 | Oppo || Unknown || Unknown || Unknown
 |}
+* : Possible via international cards
+** : Only possible via current account balance, not possible via international cards
 
 == Plants vs Zombies 3 Chinese ==
 
@@ -44,9 +46,11 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Xiaomi || Yes || Unknown || Unknown
 |-
-| Tencent/Tencent MyApp || Only possible via current balance || Unknown || Unknown
+| Tencent/Tencent MyApp || No** || Unknown || Unknown
 |-
 | Vivo || Unknown || Unknown || Unknown
 |-
 | Oppo || Unknown || Unknown || Unknown
 |}
+* : Possible via international cards
+** : Only possible via current account balance, not possible via international cards
