@@ -41,7 +41,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Tencent
 | No**
-| Unknown
+| 
 |-
 | Vivo
 | Unknown
@@ -80,7 +80,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Tencent/Tencent MyApp
 | No**
-| Unknown
+| 
 |-
 | Vivo
 | Unknown
