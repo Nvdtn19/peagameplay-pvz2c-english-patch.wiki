@@ -53,7 +53,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
-<nowiki>**</nowiki> Only possible via current account balance, not possible via international cards <br>
+<nowiki>**</nowiki> Only possible via current account balance or via TourCard, not possible via international cards <br>
 <nowiki>***</nowiki> Only possible with Chinese bank or a China region account
 
 == Plants vs Zombies 3 Chinese ==
