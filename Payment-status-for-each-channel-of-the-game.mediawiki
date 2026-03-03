@@ -6,50 +6,50 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 {| class="wikitable" style="text-align:center; width:100%;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
-| style="background-color:#f9f9f9; font-weight:bold;" | iOS
-| colspan="2" style="background-color:#fdd;" | No***
+| style="font-weight:bold;" | iOS
+| colspan="2" style="color:#d33; font-weight:bold;" | No***
 | style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Talkweb
-| style="background-color:#fdd;" | No**
-| rowspan="10" style="vertical-align:middle; background-color:#eee;" | Unknown
-| style="background-color:#fdd;" | No
+| style="color:#d33;" | No**
+| rowspan="10" style="vertical-align:middle; color:#666;" | Unknown
+| style="color:#d33;" | No
 |-
 | 360
-| style="background-color:#dfd;" | Yes*
-| style="background-color:#eee;" | Unknown
+| style="color:#28a745;" | Yes*
+| style="color:#666;" | Unknown
 |-
 | 4399
-| style="background-color:#eee;" | Unknown
-| style="background-color:#eee;" | Unknown
+| style="color:#666;" | Unknown
+| style="color:#666;" | Unknown
 |-
 | Huawei
-| style="background-color:#fdd;" | No***
-| style="background-color:#eee;" | Unknown
+| style="color:#d33;" | No***
+| style="color:#666;" | Unknown
 |-
 | Bilibili
-| style="background-color:#eee;" | Unknown
-| style="background-color:#dfd;" | PayPal
+| style="color:#666;" | Unknown
+| style="color:#28a745;" | PayPal
 |-
 | Xiaomi
-| style="background-color:#dfd;" | Yes*
-| style="background-color:#eee;" | Unknown
+| style="color:#28a745;" | Yes*
+| style="color:#666;" | Unknown
 |-
 | Lenovo
-| style="background-color:#dfd;" | Yes*
-| style="background-color:#fdd;" | No
+| style="color:#28a745;" | Yes*
+| style="color:#d33;" | No
 |-
 | Tencent
-| style="background-color:#fdd;" | No**
-| style="background-color:#eee;" | Unknown
+| style="color:#d33;" | No**
+| style="color:#666;" | Unknown
 |-
 | Vivo
-| style="background-color:#eee;" | Unknown
-| style="background-color:#eee;" | Unknown
+| style="color:#666;" | Unknown
+| style="color:#666;" | Unknown
 |-
 | Oppo
-| style="background-color:#eee;" | Unknown
-| style="background-color:#eee;" | Unknown
+| style="color:#666;" | Unknown
+| style="color:#666;" | Unknown
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
@@ -61,34 +61,34 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 {| class="wikitable" style="text-align:center; width:100%;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
-| style="background-color:#f9f9f9; font-weight:bold;" | iOS
-| colspan="2" style="background-color:#fdd;" | No***
+| style="font-weight:bold;" | iOS
+| colspan="2" style="color:#d33; font-weight:bold;" | No***
 | style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Miniwan
-| style="background-color:#eee;" | Unknown
-| rowspan="6" style="vertical-align:middle; background-color:#eee;" | Unknown
-| style="background-color:#eee;" | Unknown
+| style="color:#666;" | Unknown
+| rowspan="6" style="vertical-align:middle; color:#666;" | Unknown
+| style="color:#666;" | Unknown
 |-
 | Huawei
-| style="background-color:#fdd;" | No***
-| style="background-color:#eee;" | Unknown
+| style="color:#d33;" | No***
+| style="color:#666;" | Unknown
 |-
 | Xiaomi
-| style="background-color:#dfd;" | Yes*
-| style="background-color:#eee;" | Unknown
+| style="color:#28a745;" | Yes*
+| style="color:#666;" | Unknown
 |-
 | Tencent/Tencent MyApp
-| style="background-color:#fdd;" | No**
-| style="background-color:#eee;" | Unknown
+| style="color:#d33;" | No**
+| style="color:#666;" | Unknown
 |-
 | Vivo
-| style="background-color:#eee;" | Unknown
-| style="background-color:#eee;" | Unknown
+| style="color:#666;" | Unknown
+| style="color:#666;" | Unknown
 |-
 | Oppo
-| style="background-color:#eee;" | Unknown
-| style="background-color:#eee;" | Unknown
+| style="color:#666;" | Unknown
+| style="color:#666;" | Unknown
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
