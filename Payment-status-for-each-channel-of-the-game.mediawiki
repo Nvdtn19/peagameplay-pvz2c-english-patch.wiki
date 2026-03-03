@@ -29,7 +29,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Bilibili
 | No**
-| PayPal* (caution with high transaction fees)
+| PayPal*
 |-
 | Xiaomi
 | Yes*
