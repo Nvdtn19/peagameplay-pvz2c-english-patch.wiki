@@ -45,7 +45,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Huawei || No*** || Unknown || Unknown
 |-
-| Xiaomi || Yes || Unknown || Unknown
+| Xiaomi || Yes* || Unknown || Unknown
 |-
 | Tencent/Tencent MyApp || No** || Unknown || Unknown
 |-
