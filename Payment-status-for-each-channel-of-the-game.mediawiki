@@ -5,14 +5,14 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 [https://apps.apple.com/cn/app/wechat/id414478124 iOS]
 
 == Plants vs Zombies 2 Chinese ==
-{| class="wikitable sortable"
+{| class="wikitable sortable" style="text-align:center;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
 | iOS 
-| colspan="2" style="text-align:center;" | No***
-| Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
+| colspan="2" | No***
+| style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
-| Talkweb || No** || rowspan="10" style="vertical-align:middle; text-align:center;" | Unknown || No
+| Talkweb || No** || rowspan="10" style="vertical-align:middle;" | Unknown || No
 |-
 | 360 || Yes* || Unknown
 |-
@@ -38,14 +38,14 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 
 == Plants vs Zombies 3 Chinese ==
 
-{| class="wikitable sortable"
+{| class="wikitable sortable" style="text-align:center;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
 | iOS
-| colspan="2" style="text-align:center;" | No***
-| Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
+| colspan="2" | No***
+| style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
-| Miniwan || Unknown || rowspan="7" style="vertical-align:middle; text-align:center;" | Unknown || Unknown
+| Miniwan || Unknown || rowspan="7" style="vertical-align:middle;" | Unknown || Unknown
 |-
 | Huawei || No*** || Unknown
 |-
