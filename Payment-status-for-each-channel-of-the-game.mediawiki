@@ -6,50 +6,50 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 {| class="wikitable" style="text-align:center; width:100%;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
-| iOS
-| colspan="2" | No***
+| style="background-color:#f9f9f9; font-weight:bold;" | iOS
+| colspan="2" style="background-color:#fdd;" | No***
 | style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Talkweb
-| No**
-| rowspan="10" style="vertical-align:middle;" | Unknown
-| No
+| style="background-color:#fdd;" | No**
+| rowspan="10" style="vertical-align:middle; background-color:#eee;" | Unknown
+| style="background-color:#fdd;" | No
 |-
 | 360
-| Yes*
-| Unknown
+| style="background-color:#dfd;" | Yes*
+| style="background-color:#eee;" | Unknown
 |-
 | 4399
-| Unknown
-| Unknown
+| style="background-color:#eee;" | Unknown
+| style="background-color:#eee;" | Unknown
 |-
 | Huawei
-| No***
-| Unknown
+| style="background-color:#fdd;" | No***
+| style="background-color:#eee;" | Unknown
 |-
 | Bilibili
-| Unknown
-| PayPal
+| style="background-color:#eee;" | Unknown
+| style="background-color:#dfd;" | PayPal
 |-
 | Xiaomi
-| Yes*
-| Unknown
+| style="background-color:#dfd;" | Yes*
+| style="background-color:#eee;" | Unknown
 |-
 | Lenovo
-| Yes*
-| No
+| style="background-color:#dfd;" | Yes*
+| style="background-color:#fdd;" | No
 |-
 | Tencent
-| No**
-| Unknown
+| style="background-color:#fdd;" | No**
+| style="background-color:#eee;" | Unknown
 |-
 | Vivo
-| Unknown
-| Unknown
+| style="background-color:#eee;" | Unknown
+| style="background-color:#eee;" | Unknown
 |-
 | Oppo
-| Unknown
-| Unknown
+| style="background-color:#eee;" | Unknown
+| style="background-color:#eee;" | Unknown
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
@@ -61,34 +61,34 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 {| class="wikitable" style="text-align:center; width:100%;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
-| iOS
-| colspan="2" | No***
+| style="background-color:#f9f9f9; font-weight:bold;" | iOS
+| colspan="2" style="background-color:#fdd;" | No***
 | style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Miniwan
-| Unknown
-| rowspan="6" style="vertical-align:middle;" | Unknown
-| Unknown
+| style="background-color:#eee;" | Unknown
+| rowspan="6" style="vertical-align:middle; background-color:#eee;" | Unknown
+| style="background-color:#eee;" | Unknown
 |-
 | Huawei
-| No***
-| Unknown
+| style="background-color:#fdd;" | No***
+| style="background-color:#eee;" | Unknown
 |-
 | Xiaomi
-| Yes*
-| Unknown
+| style="background-color:#dfd;" | Yes*
+| style="background-color:#eee;" | Unknown
 |-
 | Tencent/Tencent MyApp
-| No**
-| Unknown
+| style="background-color:#fdd;" | No**
+| style="background-color:#eee;" | Unknown
 |-
 | Vivo
-| Unknown
-| Unknown
+| style="background-color:#eee;" | Unknown
+| style="background-color:#eee;" | Unknown
 |-
 | Oppo
-| Unknown
-| Unknown
+| style="background-color:#eee;" | Unknown
+| style="background-color:#eee;" | Unknown
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
