@@ -28,7 +28,7 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Oppo || Unknown || Unknown || Unknown
 |}
-* : Possible via international cards
+<nowiki>*</nowiki> : Possible via international cards
 ** : Only possible via current account balance, not possible via international cards
 
 == Plants vs Zombies 3 Chinese ==
