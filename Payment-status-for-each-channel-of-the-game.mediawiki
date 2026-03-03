@@ -1,4 +1,4 @@
-Download Alipay: [https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone Android] | [https://apps.apple.com/us/app/id333206289 iOS] 
+Download Alipay: [https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone Android] | [https://apps.apple.com/us/app/id333206289 iOS]
 
 Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm Android] | [https://apps.apple.com/cn/app/wechat/id414478124 iOS]
 
@@ -12,7 +12,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Talkweb
 | Partly**
-| rowspan="3" | Unknown
+| rowspan="3" |
 | 
 |-
 | 360
@@ -20,8 +20,8 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | 4399
-| Unknown
-| Unknown
+|
+|
 |-
 | Huawei
 | colspan="2" | No<sup>(-)</sup>
@@ -29,7 +29,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Bilibili
 | Partly**
-| rowspan="6" | Unknown
+| rowspan="6" |
 | PayPal*
 |-
 | Xiaomi
@@ -45,12 +45,12 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | Vivo
-| Unknown
-| Unknown
+|
+|
 |-
 | Oppo
-| Unknown
-| Unknown
+|
+|
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
@@ -68,17 +68,17 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | Douyin Pay<sup>(--)</sup> <br> [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Miniwan
-| Unknown
-| Unknown
-| Unknown
+|
+|
+|
 |-
 | Huawei
 | colspan="2" | No<sup>(-)</sup>
-| Unknown
+|
 |-
 | Xiaomi
 | Yes*
-| rowspan="4" | Unknown
+| rowspan="4" |
 | 
 |-
 | Tencent/Tencent MyApp
@@ -86,12 +86,12 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | Vivo
-| Unknown
-| Unknown
+|
+|
 |-
 | Oppo
-| Unknown
-| Unknown
+|
+|
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
