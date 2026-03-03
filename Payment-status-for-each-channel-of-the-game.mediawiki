@@ -1,10 +1,10 @@
 Download Alipay: 
-[Android](https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone) | 
-[iOS](https://apps.apple.com/us/app/id333206289)
+[https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone Android] | 
+[https://apps.apple.com/us/app/id333206289 iOS]
 
 Download WeChat: 
-[Android](https://play.google.com/store/apps/details?id=com.tencent.mm) | 
-[iOS](https://apps.apple.com/us/developer/wechat/id614694882)
+[https://play.google.com/store/apps/details?id=com.tencent.mm Android] | 
+[https://apps.apple.com/us/developer/wechat/id614694882 iOS]
 
 == Plants vs Zombies 2 Chinese ==
 {| class="wikitable sortable"
