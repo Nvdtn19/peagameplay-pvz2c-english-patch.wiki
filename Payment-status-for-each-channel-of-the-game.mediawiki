@@ -28,8 +28,8 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Oppo || Unknown || Unknown || Unknown
 |}
-<nowiki>*</nowiki> Possible via international cards
-<nowiki>**</nowiki> Only possible via current account balance, not possible via international cards
+<nowiki>*</nowiki> Possible via international cards <br>
+<nowiki>**</nowiki> Only possible via current account balance, not possible via international cards <br>
 <nowiki>***</nowiki> Only possible with Chinese bank or a China region account
 
 == Plants vs Zombies 3 Chinese ==
@@ -40,7 +40,7 @@ Note: The content in the table are only applies to foreign players.
 | Miniwan || Unknown || Unknown || Unknown
 |-
 | iOS
-| colspan="2" style="text-align:center;" | Only possible with Chinese bank or a China region account
+| colspan="2" style="text-align:center;" | No***
 | [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
 | Huawei || No*** || Unknown || Unknown
@@ -53,6 +53,6 @@ Note: The content in the table are only applies to foreign players.
 |-
 | Oppo || Unknown || Unknown || Unknown
 |}
-<nowiki>*</nowiki> Possible via international cards
-<nowiki>**</nowiki> Only possible via current account balance, not possible via international cards
+<nowiki>*</nowiki> Possible via international cards <br>
+<nowiki>**</nowiki> Only possible via current account balance, not possible via international cards <br>
 <nowiki>***</nowiki> Only possible with Chinese bank or a China region account
