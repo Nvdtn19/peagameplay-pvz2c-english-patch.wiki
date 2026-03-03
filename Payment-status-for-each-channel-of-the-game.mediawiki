@@ -12,7 +12,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Talkweb
 | Partly**
-| rowspan="10" | Unknown
+| rowspan="3" | Unknown
 | 
 |-
 | 360
@@ -29,6 +29,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Bilibili
 | Partly**
+| rowspan="6" | Unknown
 | PayPal*
 |-
 | Xiaomi
@@ -68,7 +69,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Miniwan
 | Unknown
-| rowspan="6" | Unknown
+| Unknown
 | Unknown
 |-
 | Huawei
@@ -77,6 +78,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | Xiaomi
 | Yes*
+| rowspan="4" | Unknown
 | 
 |-
 | Tencent/Tencent MyApp
