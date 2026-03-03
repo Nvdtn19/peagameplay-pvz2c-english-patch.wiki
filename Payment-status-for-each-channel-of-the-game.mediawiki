@@ -1,62 +1,96 @@
-Download Alipay: [https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone Android] | 
-[https://apps.apple.com/us/app/id333206289 iOS]
+Download Alipay: [https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone Android] | [https://apps.apple.com/us/app/id333206289 iOS]
 
-Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm Android] | 
-[https://apps.apple.com/cn/app/wechat/id414478124 iOS]
+Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm Android] | [https://apps.apple.com/cn/app/wechat/id414478124 iOS]
 
 == Plants vs Zombies 2 Chinese ==
-{| class="wikitable sortable" style="text-align:center;"
+{| class="wikitable" style="text-align:center; width:100%;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
-| iOS 
+| iOS
 | colspan="2" | No***
-| style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
+| style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
-| Talkweb || No** || rowspan="10" style="vertical-align:middle;" | Unknown || No
+| Talkweb
+| No**
+| rowspan="10" style="vertical-align:middle;" | Unknown
+| No
 |-
-| 360 || Yes* || Unknown
+| 360
+| Yes*
+| Unknown
 |-
-| 4399 || Unknown || Unknown
+| 4399
+| Unknown
+| Unknown
 |-
-| Huawei || No*** || Unknown
+| Huawei
+| No***
+| Unknown
 |-
-| Bilibili || Unknown || PayPal
+| Bilibili
+| Unknown
+| PayPal
 |-
-| Xiaomi || Yes* || Unknown
+| Xiaomi
+| Yes*
+| Unknown
 |-
-| Lenovo || Yes* || No
+| Lenovo
+| Yes*
+| No
 |-
-| Tencent || No** || Unknown
+| Tencent
+| No**
+| Unknown
 |-
-| Vivo || Unknown || Unknown
+| Vivo
+| Unknown
+| Unknown
 |-
-| Oppo || Unknown || Unknown
+| Oppo
+| Unknown
+| Unknown
 |}
+
 <nowiki>*</nowiki> Possible via international cards <br>
 <nowiki>**</nowiki> Only possible via current account balance, not possible via international cards <br>
 <nowiki>***</nowiki> Only possible with Chinese bank or a China region account
 
 == Plants vs Zombies 3 Chinese ==
 
-{| class="wikitable sortable" style="text-align:center;"
+{| class="wikitable" style="text-align:center; width:100%;"
 ! Channel/Platform !! Pay with Alipay !! Pay with WeChat Pay !! Other payment method
 |-
 | iOS
 | colspan="2" | No***
-| style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
+| style="text-align:left;" | Douyin Pay (unknown status), [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
-| Miniwan || Unknown || rowspan="7" style="vertical-align:middle;" | Unknown || Unknown
+| Miniwan
+| Unknown
+| rowspan="6" style="vertical-align:middle;" | Unknown
+| Unknown
 |-
-| Huawei || No*** || Unknown
+| Huawei
+| No***
+| Unknown
 |-
-| Xiaomi || Yes* || Unknown
+| Xiaomi
+| Yes*
+| Unknown
 |-
-| Tencent/Tencent MyApp || No** || Unknown
+| Tencent/Tencent MyApp
+| No**
+| Unknown
 |-
-| Vivo || Unknown || Unknown
+| Vivo
+| Unknown
+| Unknown
 |-
-| Oppo || Unknown || Unknown
+| Oppo
+| Unknown
+| Unknown
 |}
+
 <nowiki>*</nowiki> Possible via international cards <br>
 <nowiki>**</nowiki> Only possible via current account balance, not possible via international cards <br>
 <nowiki>***</nowiki> Only possible with Chinese bank or a China region account
