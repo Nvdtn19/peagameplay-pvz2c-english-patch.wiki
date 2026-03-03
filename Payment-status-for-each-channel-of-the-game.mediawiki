@@ -7,14 +7,14 @@ Note: The content in the table are only applies to foreign players.
 | Talkweb || No** || Unknown || No
 |-
 | iOS 
-| colspan="2" style="text-align:center;" | Only possible with Chinese bank or a China region account
+| colspan="2" style="text-align:center;" | No***
 | [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
 | 360 || Yes* || Unknown || Unknown
 |-
 | 4399 || Unknown || Unknown || Unknown
 |-
-| Huawei || Unknown || Unknown || Unknown
+| Huawei || No*** || Unknown || Unknown
 |-
 | Bilibili || Unknown || Unknown || PayPal
 |-
@@ -30,6 +30,7 @@ Note: The content in the table are only applies to foreign players.
 |}
 <nowiki>*</nowiki> Possible via international cards
 <nowiki>**</nowiki> Only possible via current account balance, not possible via international cards
+<nowiki>***</nowiki> Only possible with Chinese bank or a China region account
 
 == Plants vs Zombies 3 Chinese ==
 
@@ -42,7 +43,7 @@ Note: The content in the table are only applies to foreign players.
 | colspan="2" style="text-align:center;" | Only possible with Chinese bank or a China region account
 | [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card] 
 |-
-| Huawei || Unknown || Unknown || Unknown
+| Huawei || No*** || Unknown || Unknown
 |-
 | Xiaomi || Yes || Unknown || Unknown
 |-
@@ -54,3 +55,4 @@ Note: The content in the table are only applies to foreign players.
 |}
 <nowiki>*</nowiki> Possible via international cards
 <nowiki>**</nowiki> Only possible via current account balance, not possible via international cards
+<nowiki>***</nowiki> Only possible with Chinese bank or a China region account
