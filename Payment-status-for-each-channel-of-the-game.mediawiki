@@ -24,8 +24,8 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | 4399
-|
-|
+| Partly**
+| QQ Wallet
 |-
 | Huawei
 | colspan="2" | No<sup>(-)</sup>
