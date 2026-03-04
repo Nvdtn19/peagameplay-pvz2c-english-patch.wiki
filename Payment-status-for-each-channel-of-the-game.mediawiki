@@ -72,7 +72,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |
 |-
 | Tencent/Tencent MyApp
-| Partly**
+| Yes**
 | 
 |
 |-
@@ -81,7 +81,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |
 |-
 | Xiaomi
-| Yes*
+| Yes**
 | rowspan="3" |
 | 
 |-
