@@ -11,20 +11,20 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | Douyin Pay<sup>(--)</sup> <br> [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Talkweb
-| Partly**
+| Yes**
 | rowspan="4" |
 | 
 |-
 | Tencent/Tencent MyApp
-| Partly**
+| Yes**
 | 
 |-
 | 360
-| 
+| Yes**
 | 
 |-
 | 4399
-| Partly**
+| Yes**
 | QQ Wallet
 |-
 | Huawei
@@ -32,16 +32,16 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | Bilibili
-| Partly**
+| Yes**
 | rowspan="5" |
 | PayPal
 |-
 | Xiaomi
-| Yes*
+| Yes**
 | 
 |-
 | Lenovo
-| Yes*
+| Yes* (without app)
 | 
 |-
 | Vivo
@@ -54,7 +54,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
-<nowiki>**</nowiki> Only possible via current account balance or via a tour card, but not possible via a non-Chinese Visa/MasterCard card <br>
+<nowiki>**</nowiki> Possible via international cards, but you must install the Alipay/WeChat Pay app first
 <nowiki>(--)</nowiki> Requires either a China inland bank or a China region account in order to pay
 
 == Plants vs Zombies 3 Chinese ==
@@ -95,6 +95,6 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |}
 
 <nowiki>*</nowiki> Possible via international cards <br>
-<nowiki>**</nowiki> Only possible via current account balance or via a tour card, but not possible via a non-Chinese Visa/MasterCard card <br>
+<nowiki>**</nowiki> Possible via international cards, but you must install the Alipay/WeChat Pay app first <br>
 <nowiki>(-)</nowiki> Requires a China region account in order to pay <br>
 <nowiki>(--)</nowiki> Requires either a China inland bank or a China region account in order to pay
