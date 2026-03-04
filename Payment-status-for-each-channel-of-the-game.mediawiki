@@ -41,7 +41,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | Lenovo
-| Yes* (without app)
+| Yes* (even without app)
 | 
 |-
 | Vivo
