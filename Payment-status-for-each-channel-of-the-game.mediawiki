@@ -25,7 +25,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | 4399
 | Yes**
-| QQ Wallet
+| QQ Wallet <br> Exchange coins
 |-
 | Huawei
 | colspan="2" | Not with non-China Huawei account
