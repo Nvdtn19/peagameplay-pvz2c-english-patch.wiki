@@ -8,7 +8,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |-
 | iOS
 | colspan="2" | No<sup>(-)</sup>
-| Douyin Pay<sup>(-)</sup>, [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
+| Douyin Pay<sup>(--)</sup>, [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Talkweb
 | Yes**
@@ -28,8 +28,8 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | QQ Wallet, Exchange coins
 |-
 | Huawei
-| colspan="2" | Not with non-China Huawei account
-| 
+| colspan="2" | Yes<sup>(--)</sup>, also via QR
+| Huawei Points
 |-
 | Bilibili
 | Yes**
@@ -41,7 +41,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | 
 |-
 | Lenovo
-| Yes* (even without app)
+| Yes*, also via QR
 | 
 |-
 | Vivo
@@ -55,7 +55,8 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 
 <nowiki>*</nowiki> Possible via international cards <br>
 <nowiki>**</nowiki> Possible via international cards, but you must install the corresponding payment app first <br>
-<nowiki>(-)</nowiki> Requires either a China inland bank or a China region account in order to pay
+<nowiki>(-)</nowiki> Requires a China region account of Channel/Platform in order to pay <br>
+<nowiki>(--)</nowiki> Requires either a China inland bank or a China region account in order to pay
 
 == Plants vs Zombies 3 Chinese ==
 
@@ -77,7 +78,7 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |
 |-
 | Huawei
-| colspan="2" | Not with non-China Huawei account
+| colspan="2" | Yes<sup>(--)</sup>, also via QR
 |
 |-
 | Xiaomi
@@ -96,4 +97,5 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 
 <nowiki>*</nowiki> Possible via international cards <br>
 <nowiki>**</nowiki> Possible via international cards, but you must install the corresponding payment app first <br>
-<nowiki>(-)</nowiki> Requires either a China inland bank or a China region account in order to pay
+<nowiki>(-)</nowiki> Requires a China region account of Channel/Platform in order to pay <br>
+<nowiki>(--)</nowiki> Requires either a China inland bank or a China region account in order to pay
