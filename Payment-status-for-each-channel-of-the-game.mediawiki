@@ -11,44 +11,45 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 | Douyin Pay<sup>(--)</sup> <br> [https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version#notes-about-paying-in-the-game iTunes Chinese Gift Card]
 |-
 | Talkweb
-| Yes**
-| rowspan="4" |
+| colspan="2" | Yes**
 | 
 |-
 | Tencent/Tencent MyApp
-| Yes**
-| 
+| colspan="2" | Yes** 
+|
 |-
 | 360
-| Yes**
-| 
+| colspan="2" | Yes** 
+|
 |-
 | 4399
-| Yes**
+| colspan="2" | Yes**
 | QQ Wallet, Exchange coins
 |-
 | Huawei
-| colspan="2" | Yes<sup>(-)</sup>, also via QR
+| colspan="2" | Yes*<sup>(-)</sup>, also via QR
 | Huawei Points
 |-
 | Bilibili
-| Yes**
-| rowspan="5" |
+| colspan="2" | Yes**
 | PayPal**
 |-
 | Xiaomi
-| Yes**
-| 
+| colspan="2" | Yes** 
+|
 |-
 | Lenovo
 | Yes*, also via QR
-| 
+| Yes**
+|
 |-
 | Vivo
 |
 |
+|
 |-
 | Oppo
+|
 |
 |
 |}
@@ -73,24 +74,24 @@ Download WeChat: [https://play.google.com/store/apps/details?id=com.tencent.mm A
 |
 |-
 | Tencent/Tencent MyApp
-| Yes**
-| 
+| colspan="2" | Yes**
 |
 |-
 | Huawei
-| colspan="2" | Yes<sup>(-)</sup>, also via QR
+| colspan="2" | Yes*<sup>(-)</sup>, also via QR
 |
 |-
 | Xiaomi
-| Yes**
-| rowspan="3" |
-| 
+| colspan="2" | Yes**
+|
 |-
 | Vivo
 |
 |
+|
 |-
 | Oppo
+|
 |
 |
 |}
