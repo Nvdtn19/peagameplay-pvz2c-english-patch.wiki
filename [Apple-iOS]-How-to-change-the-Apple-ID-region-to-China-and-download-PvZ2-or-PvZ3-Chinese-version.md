@@ -44,11 +44,12 @@ Once filled out, tap Next (or Done) in the top right corner.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/154313b8-bae8-4a6e-9a1a-be83e9bc9e40" />
 
-# PvZ2 Chinese version
+<details>
+<summary><h2>PvZ2 Chinese version</h2></summary>
+
 App Store link: https://apps.apple.com/cn/app/植物大战僵尸2/id639516529?l=en
 
-Part 1: Setting Up Text Replacements 
-
+<h4>Part 1: Setting Up Text Replacements</h4>
 Given the game won't allow you to paste the Chinese ID directly, you will need to set up the Text Replacements feature so don't have to manually type complex Chinese characters or long ID numbers later.
 
  * Open your devive Settings app.
@@ -77,29 +78,14 @@ Alternatives, you can get another Chinese ID from these documentation:
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/79845379-5da4-4bdb-bb6b-3c5b53ea9f8f" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/242597cb-e5e3-4ce3-b1f8-3c5f0fa6748a" />
 
-Part 2: In-Game Account Binding & Verification
+<h4>Part 2: Verification</h4>
+Now launch the game and follow these steps to bind your account and verify the identity. You might also want to [sync your progress](https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version/_edit#account-binding-and-transferring-to-a-new-device) first before playing.
 
-Now launch the game and follow these steps to bind your account and verify the identity.
-
-Step 1: On the main game screen, tap the Account Bind button (the icon with blue and orange arrows labeled 账号绑定) located on the left side.
-
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/cfcdf78a-c0a6-4c25-845a-af2b399250a5" />
-
-Step 2: A menu will appear. Tap the purple button labeled 通过 Apple 登录 (Bind with Apple).
-
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/4ff61271-1ebe-4092-a6fd-99f758a2408b" />
-
-Step 3: A confirmation pop-up will appear explaining that binding saves your progress. Tap the purple 确定 (Confirm) button on the left.
-
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/e3a9fff3-2fcd-4f17-9599-3875f188fc36" />
-
-If you want to import (transfer) your progress from another device, tap the button labeled 账号转移 (Account Transfer), tap the green button on the right with the Apple icon to sync your progress, but note that you can't have your progress in both of two devices at the same time. 
-
-Step 5: Once bound, tap the large purple button 开始游戏 (Start Game) in the center of the screen.
+Step 1: Tap the large purple button 开始游戏 (Start Game) in the center of the screen.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b27ddd77-ae84-41d8-b6d4-4440cb7fdcfc" />
 
-Step 6: Real-Name Verification
+Step 2: Real-Name Verification
 
 A green pop-up titled 实名认证 will appear. This is required to play. Use the shortcuts you created in Part 1:
  * Name Field (姓名): Tap the box, type cnid on your keyboard, and press Space. It will automatically change to 王天祺.
@@ -109,8 +95,49 @@ A green pop-up titled 实名认证 will appear. This is required to play. Use th
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/6cb8361a-ff32-4d15-bcf5-342cc615d847" />
 
 You should now be able to enter the game!
+</details>
 
-# PvZ3 Chinese version
+<details>
+<summary><h3>Account binding and transferring to a new device</h3></summary>
+
+The current possible way to save your progress is using Apple ID, Weibo or WeChat and this only works on iOS. **You can't transfer your progress to an Android device.** You must complete these steps in your device settings or apps before attempting to Bind or Transfer:
+
+* For Apple ID: Go to your device Settings and ensure you are logged into iCloud.
+* For WeChat/Weibo: You must have the official WeChat or Weibo app installed on your device and be logged into your account within that app.
+
+<h4>Part 1: Account Binding (Syncing Your Save)</h4>
+Use this to link your current local progress to a cloud account. You only need to do this once.
+
+* Access Menu: Tap the shield-and-arrows icon ("账号绑定") at the bottom-left of the main screen.
+* Select Platform: Choose Weibo, WeChat or Apple ID.
+  * Note: You can bind to both Weibo, WeChat and Apple ID at the same time for extra security.
+  * ⚠️ The 3-Time Lifetime Limit: Each individual social account (e.g., one specific WeChat ID) has a limit of 3 binding actions in its lifetime; if you reach the limit, you must use a different social account to bind.. Linking to Apple ID does not use up your WeChat limit; they are independent. 
+
+<img width="600" style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/e55d94f2-b06d-40cb-9395-8fa97f0fe378" />
+
+* Confirm: Tap the purple "确定" (Confirm) button.
+
+<img width="600" style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/4d7945cf-342d-4694-9af5-94fb121a37f6" />
+
+<h4>Part 2: Progress Transfer (Moving Progress to a New Device)</h4>
+Use this to "pull" a saved game from the cloud onto your current device. Read every step carefully to avoid data loss.
+
+* **Navigate to Transfer Tab**: Open the account menu and select the second tab at the top: "账号转移" (Account Transfer).
+* Check Your Current Status (The Pre-Bound Block):
+  * If the device you're going to transfer to is currently binding to an account at the first tab, the "Transfer" buttons may be locked or inactive.
+  * STOP: Do not unbind your current account just to try and transfer a different save. If you unbind, your current progress is no longer backed up. When the new save is transferred in, your previous save will be nuked (permanently deleted) with no way to recover it.
+* **Select Your Source:** If you are ready to proceed, tap the "账号转移" button for the platform where your target save is stored. **There's no limit on how many transferring times you can do, unlike when binding.**
+
+<img width="600" style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/d55f431a-445e-488e-a5b3-cbf516739ea8" />
+
+* The Point of No Return: A final confirmation popup will appear.
+  * ⚠️ FINAL WARNING: Tapping the purple "确定" (Confirm) button will permanently erase any local progress currently on this device and replace it with the cloud save. Ensure you are moving the correct data before clicking.
+
+<img width="600" style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/9d53a445-d2e7-477a-9d33-ef9b43956fba" />
+</details>
+
+<details>
+<summary><h2>PvZ3 Chinese version</h2></summary>
 App Store link: https://apps.apple.com/cn/app/植物大战僵尸3/id6742597160?l=en
 
 Step 1: On the main title screen, tap the large green button 登录 (Login/Start).
@@ -143,8 +170,11 @@ This version is more user-friendly and allows you to paste the ID directly witho
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/1e69e179-49e9-43ea-9d94-f2d1f9cde628" />
 
 Once submitted, you should be fully verified and able to play PvZ3C!
+</details>
 
-# Notes about paying in the game
+<details>
+<summary><h1>Notes about paying in the game</h1></summary>
+
 Chinese versions of PvZ offer plenty of free rewards, making top-ups largely unnecessary compared to the international version. However, if you must top up:
  * Account Management: Absolutely do not change your primary Apple ID region to China. Instead, create a brand-new Apple ID dedicated to the China region and sign in only through the App Store (do not sign into iCloud). This ensures the safety of your photos, messages, and backups on your main account.
  * Payment via Alipay/WeChat Pay/Douyin Pay: This method requires a verified Passport or Chinese ID card, along with a linked local bank card. This is nearly impossible for foreigners.
@@ -162,3 +192,4 @@ Important Notes:
 
  * This is a one-time activation; once completed, you can use China iTunes gift card codes normally.
  * You must use a separate Chinese Apple ID as mentioned above. If you switch the account region back to your home country, Apple will require you to reactivate the verification from scratch.
+</details>
