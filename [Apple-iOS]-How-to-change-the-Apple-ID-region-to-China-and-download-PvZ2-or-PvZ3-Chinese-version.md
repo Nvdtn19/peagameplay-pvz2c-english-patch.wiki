@@ -111,7 +111,7 @@ Use this to link your current local progress to a cloud account. You only need t
 * Access Menu: Tap the shield-and-arrows icon ("账号绑定") at the bottom-left of the main screen.
 * Select Platform: Choose Weibo, WeChat or Apple ID.
   * Note: You can bind to both Weibo, WeChat and Apple ID at the same time for extra security.
-  * ⚠️ The 3-Time Lifetime Limit: Each individual social account (e.g., one specific WeChat ID) has a limit of 3 binding actions in its lifetime; if you reach the limit, you must use a different social account to bind. Binding to WeChat/Weibo while you're binding Apple does not use up your Apple limit; they are independent. 
+  * ⚠️ The 3-Time Lifetime Limit: Each individual social account (e.g., one specific WeChat ID) has a limit of 3 binding actions in its lifetime; if you reach the limit, you must use a different social account to bind. Binding to another platform when you're currently binding to one (eg. binding WeChat/Weibo while you're binding Apple) does not use up your main platform limit; they are independent. 
 
 <img width="600" style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/e55d94f2-b06d-40cb-9395-8fa97f0fe378" />
 
