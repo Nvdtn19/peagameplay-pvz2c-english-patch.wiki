@@ -106,7 +106,7 @@ The current possible way to save your progress is using Apple ID, Weibo or WeCha
 * For WeChat/Weibo: You must have the official WeChat or Weibo app installed on your device and be logged into your account within that app.
 
 <h4>Part 1: Account Binding (Syncing Your Save)</h4>
-Use this to link your current local progress to a cloud account. You only need to do this once.
+Use this to link your current local progress to a cloud account.
 
 * Access Menu: Tap the shield-and-arrows icon ("账号绑定") at the bottom-left of the main screen.
 * Select Platform: Choose Weibo, WeChat or Apple ID.
