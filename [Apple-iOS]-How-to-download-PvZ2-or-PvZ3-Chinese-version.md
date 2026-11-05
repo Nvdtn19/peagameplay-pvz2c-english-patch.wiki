@@ -171,7 +171,7 @@ Use this to "pull" a saved game from the cloud onto your current device. Read ev
 </details>
 
 <details>
-<summary><h2>PvZ3 Chinese version</h2></summary>
+<summary><h1>PvZ3 Chinese version</h1></summary>
 App Store link: https://apps.apple.com/cn/app/植物大战僵尸3/id6742597160?l=en
 
 Step 1: On the main title screen, tap the large green button 登录 (Login/Start).
