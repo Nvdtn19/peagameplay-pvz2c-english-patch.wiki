@@ -74,7 +74,6 @@ Once filled out, tap Next (or Done) in the top right corner.
 
 <details>
 <summary><h1>PvZ2 Chinese version</h1></summary>
-----
 App Store link: https://apps.apple.com/cn/app/植物大战僵尸2/id639516529?l=en
 
 <h2>Part 1: Setting Up Text Replacements</h2>
