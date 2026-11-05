@@ -4,8 +4,6 @@ Important Notes:
  * **Downloaded apps remain functional**: Any apps downloaded using the Chinese account remain on your device and work normally even after you switch the App Store back to your primary account.
  * Once changed, some parts of the App Store interface will switch to Chinese.
 
-----
-
 ## Step 1: Create a new Apple Account
 <details>
 <summary><h3>From website</h3></summary>
@@ -35,8 +33,6 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 * **Phone Number:** You can use your standard non-Chinese mobile phone number for SMS two-factor verification (duplicate phone numbers are allowed).
 </details>
 
-----
-
 ## Step 2: Sign Out of the App Store on iPhone
 
 1. Open **Settings** on your iPhone. Tap the User Profile in the top.
@@ -45,8 +41,6 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 
 2. Tap **Media & Purchases** then tap **Sign Out** in the popup, and then login to the account you created in **Step 1**.
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/fbcc1d29-324c-4698-8868-b6ab1d52b0b1" />
-
----
 
 ## Step 3: Sign In with Your Secondary Account and setup regions
 
@@ -80,7 +74,7 @@ Once filled out, tap Next (or Done) in the top right corner.
 
 <details>
 <summary><h1>PvZ2 Chinese version</h1></summary>
-
+----
 App Store link: https://apps.apple.com/cn/app/植物大战僵尸2/id639516529?l=en
 
 <h2>Part 1: Setting Up Text Replacements</h2>
