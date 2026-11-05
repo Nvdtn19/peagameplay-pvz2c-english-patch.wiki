@@ -1,34 +1,68 @@
 # Changing regions
 Important Notes:
- * You cannot change your region if you have active Apple subscriptions (like Apple Music, TV+, or iCloud storage) or an active Store Credit balance. You must cancel subscriptions and spend your balance first. **It's highly recommend that you create a brand new Apple Account with normal region, then set the App Store region of that specific account to China later (as guided in this page), and use that account to download from Chinese App Store, rather than trying to change the region on your main account.**
+ * **Do not try to switch your main account's region to Chinese:** Changing the region of an existing account now requires a +86 number. Creating a dedicated second account and then follow these steps below bypasses all of these restrictions. This also allows your main Apple ID to remain signed into iCloud, iMessage, and FaceTime, while a secondary Apple ID is used exclusively for the App Store (Media & Purchases).
+ * **Downloaded apps remain functional**: Any apps downloaded using the Chinese account remain on your device and work normally even after you switch the App Store back to your primary account.
  * Once changed, some parts of the App Store interface will switch to Chinese.
- * If you ever need to switch back to your original region, the steps are identical, but you'll need to make sure you have a valid payment method or address for that specific country ready to go.
 
-Step 1: Open the App Store on your iPhone. Tap the User Profile icon (the blue avatar) in the top right corner of the screen.
+----
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/b72caf9f-bd56-4eba-88b7-86988f557ec9" />
+### Step 1: Create a new Apple Account
+<details>
+<summary><h3>From website</h3></summary>
 
-Step 2: At the top of the Account menu, tap on your Name / Apple ID (e.g., the section showing your email address). You may be asked to verify your identity with Face ID or your password.
+1. Open a browser window and go to https://account.apple.com/account
+2. Fill in your details:
+* **Country / Region:** Select your normal country (it can be non-Chinese).
+* **Email:** Use an active email address never previously linked to an Apple ID.
+* **Phone Number:** You can use your standard non-Chinese mobile phone number for SMS two-factor verification (duplicate phone numbers are allowed).
+</details>
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/d95fa9a1-8d7c-4c94-b529-93e6430cd87c" />
+<details>
+<summary><h3>From your phone</h3></summary>
 
-Step 3: On the Account Settings page, look for and tap on the option labeled "Country/Region".
+1. This method requires sign out of your main Apple account before you can register a new one. **Only use this method if you can't use the website method, and ensure that you have backed up your account data.**
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/6ede60cd-e10a-453f-82da-861fbdbccf59" />
+If you can't sign out due to restrictions, see the solution: https://support.apple.com/en-us/101973
 
-Step 4: Tap the blue button that says "Change Country or Region".
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/e2676191-ccd8-49e7-a7ba-950ea573fc64" />
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/dc426e8c-15fb-42a6-ac58-cd1f19daa922" />
+2. After sign out, tap the User Profile in the top, and then create a new Apple Account.
 
-Step 5: Scroll down the list of countries until you find "China mainland". Tap on it to select it.
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/98d13a44-af95-4fcf-9e47-a816e88a915f" />
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/045eaf98-3dfc-4123-9915-e395de1eb3d3" />
+* **Country / Region:** Select your normal country (it can be non-Chinese).
+* **Email:** Use an active email address never previously linked to an Apple ID.
+* **Phone Number:** You can use your standard non-Chinese mobile phone number for SMS two-factor verification (duplicate phone numbers are allowed).
+</details>
 
-Step 6: The Chinese Terms & Conditions page will appear. Tap "Agree" in the top right corner to proceed.
+----
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/a2564f5a-6a76-40e1-a943-a2dd8fb0d8a8" />
+### Step 2: Sign Out of the App Store on iPhone
 
-Step 7: Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
+1. Open **Settings** on your iPhone. Tap the User Profile in the top.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/98d13a44-af95-4fcf-9e47-a816e88a915f" />
+
+2. Tap **Media & Purchases** then tap **Sign Out** in the popup, and then login to the account you created in **Step 1**.
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/fbcc1d29-324c-4698-8868-b6ab1d52b0b1" />
+
+---
+
+### Step 3: Sign In with Your Secondary Account
+
+1. While still in **Settings** > **[Your Name]**, tap **Media & Purchases** again.
+2. When the pop-up appears asking to continue with your primary account, tap **Not [Your Name]?**.
+3. Login with the newly created account from **Step 1**.
+4. Open the **App Store**, search for any free apps and click **Get**.
+5. A system prompt will appear stating: *"This Apple ID has not yet been used in the iTunes Store."* Tap **Review**.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/52a2ebe3-49b4-44e4-8e18-146e72c79402" />
+
+6. Click to your country name and scroll down the list of countries until you find "China mainland". Tap on it to select it, and then agree to the terms and conditions.
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/6fbdd792-6b7a-4586-a278-6e2fde44bb7c" />
+
+7. Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
  * Payment Method: Select None (This is crucial if you do not have a Chinese payment method).
  * Billing Name: Leave as is (Your Last Name, Your First Name).
  * Billing Address:
