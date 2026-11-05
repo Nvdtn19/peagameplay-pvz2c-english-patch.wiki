@@ -5,15 +5,15 @@ Important Notes:
  * Once changed, some parts of the App Store interface will switch to Chinese.
 
 ## Step 1: Create a new Apple Account
-<details>
-<summary><h3>From website</h3></summary>
+### From website
 
 1. Open a browser window and go to https://account.apple.com/account
 2. Fill in your details:
-* **Country / Region:** Select your normal country (it can be non-Chinese).
-* **Email:** Use an active email address never previously linked to an Apple ID.
-* **Phone Number:** You can use your standard non-Chinese mobile phone number for SMS two-factor verification (duplicate phone numbers are allowed).
-</details>
+   * **Country / Region:** Select your normal country (it can be non-Chinese).
+   * **Email:** Use an active email address never previously linked to an Apple ID.
+   * **Phone Number:** You can use your standard non-Chinese mobile phone number for SMS two-factor verification (duplicate phone numbers are allowed).
+
+Note: If this method does not work for whatever reasons, switch to "From your phone" method.
 
 <details>
 <summary><h3>From your phone</h3></summary>
@@ -56,7 +56,7 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/6fbdd792-6b7a-4586-a278-6e2fde44bb7c" />
 
 6. Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
- * Payment Method: Select None (This is crucial if you do not have a Chinese payment method).
+ * Payment Method: None
  * Billing Name: Leave as is (Your Last Name, Your First Name).
  * Billing Address:
    * Street: None
