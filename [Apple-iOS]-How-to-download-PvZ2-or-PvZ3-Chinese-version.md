@@ -79,7 +79,7 @@ Once filled out, tap Next (or Done) in the top right corner.
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/154313b8-bae8-4a6e-9a1a-be83e9bc9e40" />
 
 <details>
-<summary><h2>PvZ2 Chinese version</h2></summary>
+<summary><h1>PvZ2 Chinese version</h1></summary>
 
 App Store link: https://apps.apple.com/cn/app/植物大战僵尸2/id639516529?l=en
 
