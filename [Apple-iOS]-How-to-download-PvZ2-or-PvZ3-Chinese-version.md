@@ -83,7 +83,7 @@ Once filled out, tap Next (or Done) in the top right corner.
 
 App Store link: https://apps.apple.com/cn/app/植物大战僵尸2/id639516529?l=en
 
-<h4>Part 1: Setting Up Text Replacements</h4>
+<h2>Part 1: Setting Up Text Replacements</h2>
 Given the game won't allow you to paste the Chinese ID directly, you will need to set up the Text Replacements feature so don't have to manually type complex Chinese characters or long ID numbers later.
 
  * Open your devive Settings app.
@@ -112,7 +112,7 @@ Alternatives, you can get another Chinese ID from these documentation:
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/79845379-5da4-4bdb-bb6b-3c5b53ea9f8f" />
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/242597cb-e5e3-4ce3-b1f8-3c5f0fa6748a" />
 
-<h4>Part 2: Verification</h4>
+<h2>Part 2: Verification</h2>
 Now launch the game and follow these steps to bind your account and verify the identity. You might also want to [sync your progress](https://github.com/Nvdtn19/peagameplay-pvz2c-english-patch/wiki/%5BApple-iOS%5D-How-to-change-the-Apple-ID-region-to-China-and-download-PvZ2-or-PvZ3-Chinese-version/_edit#account-binding-and-transferring-to-a-new-device) first before playing.
 
 Step 1: Tap the large purple button 开始游戏 (Start Game) in the center of the screen.
@@ -132,14 +132,14 @@ You should now be able to enter the game!
 </details>
 
 <details>
-<summary><h3>Account binding and transferring to a new device</h3></summary>
+<summary><h2>Account binding and transferring to a new device</h2></summary>
 
 The current possible way to save your progress is using Apple ID, Weibo or WeChat and this only works on iOS. **You can't transfer your progress to an Android device.** You must complete these steps in your device settings or apps before attempting to Bind or Transfer:
 
 * For Apple ID: Go to your device Settings and ensure you are logged into iCloud.
 * For WeChat/Weibo: You must have the official WeChat or Weibo app installed on your device and be logged into your account within that app.
 
-<h4>Part 1: Account Binding (Syncing Your Save)</h4>
+<h3>Account Binding (Syncing Your Save)</h3>
 Use this to link your current local progress to a cloud account.
 
 * Access Menu: Tap the shield-and-arrows icon ("账号绑定") at the bottom-left of the main screen.
@@ -153,7 +153,7 @@ Use this to link your current local progress to a cloud account.
 
 <img width="600" style="max-width: 100%; height: auto;" alt="image" src="https://github.com/user-attachments/assets/4d7945cf-342d-4694-9af5-94fb121a37f6" />
 
-<h4>Part 2: Progress Transfer (Moving Progress to a New Device)</h4>
+<h3>Progress Transfer (Moving Progress to a New Device)</h3>
 Use this to "pull" a saved game from the cloud onto your current device. Read every step carefully to avoid data loss.
 
 * **Navigate to Transfer Tab**: Open the account menu and select the second tab at the top: "账号转移" (Account Transfer).
