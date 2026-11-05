@@ -1,4 +1,4 @@
-# Changing regions
+# Create a new account and changing regions
 Important Notes:
  * **Do not try to switch your main account's region to Chinese:** Changing the region of an existing account now requires a +86 number. Creating a dedicated second account and then follow these steps below bypasses all of these restrictions. This also allows your main Apple ID to remain signed into iCloud, iMessage, and FaceTime, while a secondary Apple ID is used exclusively for the App Store (Media & Purchases).
  * **Downloaded apps remain functional**: Any apps downloaded using the Chinese account remain on your device and work normally even after you switch the App Store back to your primary account.
@@ -6,7 +6,7 @@ Important Notes:
 
 ----
 
-### Step 1: Create a new Apple Account
+## Step 1: Create a new Apple Account
 <details>
 <summary><h3>From website</h3></summary>
 
@@ -37,7 +37,7 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 
 ----
 
-### Step 2: Sign Out of the App Store on iPhone
+## Step 2: Sign Out of the App Store on iPhone
 
 1. Open **Settings** on your iPhone. Tap the User Profile in the top.
 
@@ -48,7 +48,7 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 
 ---
 
-### Step 3: Sign In with Your Secondary Account
+## Step 3: Sign In with Your Secondary Account
 
 1. While still in **Settings** > **[Your Name]**, tap **Media & Purchases** again.
 2. When the pop-up appears asking to continue with your primary account, tap **Not [Your Name]?**.
