@@ -47,16 +47,15 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 1. While still in **Settings** > **[Your Name]**, tap **Media & Purchases** again.
 2. When the pop-up appears asking to continue with your primary account, tap **Not [Your Name]?**.
 3. Login with the newly created account from **Step 1**.
-4. Open the **App Store**, search for any free apps and click **Get**.
-5. A system prompt will appear stating: *"This Apple ID has not yet been used in the iTunes Store."* Tap **Review**.
+4. A system prompt will appear stating: *"This Apple ID has not yet been used in the iTunes Store."* Tap **Review**. (If the popup does not appears, open the **App Store**, search for any free apps and click **Get**).
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/52a2ebe3-49b4-44e4-8e18-146e72c79402" />
 
-6. Click to your country name and scroll down the list of countries until you find "China mainland". Tap on it to select it, and then agree to the terms and conditions.
+5. Click to your country name and scroll down the list of countries until you find "China mainland". Tap on it to select it, and then agree to the terms and conditions.
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/6fbdd792-6b7a-4586-a278-6e2fde44bb7c" />
 
-7. Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
+6. Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
  * Payment Method: Select None (This is crucial if you do not have a Chinese payment method).
  * Billing Name: Leave as is (Your Last Name, Your First Name).
  * Billing Address:
