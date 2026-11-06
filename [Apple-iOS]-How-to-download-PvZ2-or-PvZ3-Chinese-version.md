@@ -34,6 +34,8 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 
 ## Step 2: Sign Out of the App Store on iPhone
 
+⚠️ NOTE: If you use the "From your phone" method in Step 1, it is not required to do this step. 
+
 1. Open **Settings** on your iPhone. Tap the User Profile in the top.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/98d13a44-af95-4fcf-9e47-a816e88a915f" />
@@ -41,20 +43,23 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 2. Tap **Media & Purchases** then tap **Sign Out** in the popup, and then login to the account you created in **Step 1**.
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/fbcc1d29-324c-4698-8868-b6ab1d52b0b1" />
 
+3. While still in **Settings** > **[Your Name]**, tap **Media & Purchases** again.
+
+4. When the pop-up appears asking to continue with your primary account, tap **Not [Your Name]?**.
+
+5. Login with the newly created account from **Step 1**.
+
 ## Step 3: Sign In with Your Secondary Account and setup regions
 
-1. While still in **Settings** > **[Your Name]**, tap **Media & Purchases** again.
-2. When the pop-up appears asking to continue with your primary account, tap **Not [Your Name]?**.
-3. Login with the newly created account from **Step 1**.
-4. A system prompt will appear stating: *"This Apple ID has not yet been used in the iTunes Store."* Tap **Review**. (If the popup does not appears, open the **App Store**, search for any free apps and click **Get**).
+1. A system prompt will appear stating: *"This Apple ID has not yet been used in the iTunes Store."* Tap **Review**. (If the popup does not appears, open the **App Store**, search for any free apps and click **Get**).
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/52a2ebe3-49b4-44e4-8e18-146e72c79402" />
 
-5. Click to your country name and scroll down the list of countries until you find "China mainland". Tap on it to select it, and then agree to the terms and conditions.
+2. Click to your country name and scroll down the list of countries until you find "China mainland". Tap on it to select it, and then agree to the terms and conditions.
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/6fbdd792-6b7a-4586-a278-6e2fde44bb7c" />
 
-6. Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
+3. Entering billing information. Fill out the form exactly as shown in the last screenshot to bypass the payment requirement:
  * Payment Method: None
  * Billing Name: Leave as is (Your Last Name, Your First Name).
  * Billing Address:
