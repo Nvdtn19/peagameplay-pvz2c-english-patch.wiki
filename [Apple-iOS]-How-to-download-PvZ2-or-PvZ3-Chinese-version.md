@@ -17,7 +17,7 @@ Note: If this method does not work for whatever reasons, switch to "From your ph
 <details>
 <summary><h3>From your phone</h3></summary>
 
-1. This method requires sign out of your main Apple account before you can register a new one. **Only use this method if you can't use the website method, and ensure that you have backed up your account data.**
+1. This method requires sign out of your main Apple account before you can register a new one. **Only use this method if you can't use the website method, and ensure that you have backed up your main account login info.**
 
 If you can't sign out due to restrictions, see the solution: https://support.apple.com/en-us/101973
 
