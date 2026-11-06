@@ -34,7 +34,7 @@ If you can't sign out due to restrictions, see the solution: https://support.app
 
 ## Step 2: Sign Out of the App Store on iPhone
 
-⚠️ NOTE: If you use the "From your phone" method in Step 1, it is not required to do this step. 
+⚠️ NOTE: If you use the "From your phone" method in Step 1, it is not required to do this step. Switch to Step 3.
 
 1. Open **Settings** on your iPhone. Tap the User Profile in the top.
 
