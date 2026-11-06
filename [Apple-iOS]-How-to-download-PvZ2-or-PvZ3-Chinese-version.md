@@ -15,7 +15,7 @@ Important Notes:
 Note: If this method does not work for whatever reasons, switch to "From your phone" method.
 
 <details>
-<summary><h3>From your phone</h3></summary>
+<summary><h3>From your phone (click to expand)</h3></summary>
 
 1. This method requires sign out of your main Apple account before you can register a new one. **Only use this method if you can't use the website method, and ensure that you have backed up your main account login info so that you can switch back after download the game.**
 
