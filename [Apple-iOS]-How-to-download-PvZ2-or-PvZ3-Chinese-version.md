@@ -17,24 +17,14 @@ Note: If this method does not work for whatever reasons, switch to "From your ph
 <details>
 <summary><h3>From your phone (click to expand)</h3></summary>
 
-1. This method requires sign out of your main Apple account before you can register a new one. **Only use this method if you can't use the website method, and ensure that you have backed up your main account login info so that you can switch back after download the game.**
-
-If you can't sign out due to restrictions, see the solution: https://support.apple.com/en-us/101973
-
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/e2676191-ccd8-49e7-a7ba-950ea573fc64" />
-
-2. After sign out, tap the User Profile in the top, and then create a new Apple Account.
-
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/98d13a44-af95-4fcf-9e47-a816e88a915f" />
+Go to Settings > Mail > Account > Add Account to create a new iCloud account.
 
 * **Country / Region:** Select your normal country (it can be non-Chinese).
-* **Email:** Use an active email address never previously linked to an Apple ID.
+* **Email:** Use an active email address never previously linked to an Apple ID, or let the system create a new iCloud address.
 * **Phone Number:** You can use your standard non-Chinese mobile phone number for SMS two-factor verification (duplicate phone numbers are allowed).
 </details>
 
 ## Step 2: Sign Out of the App Store on iPhone
-
-⚠️ NOTE: If you use the "From your phone" method in Step 1, it is not required to do this step. Switch to Step 3.
 
 1. Open **Settings** on your iPhone. Tap the User Profile in the top.
 
