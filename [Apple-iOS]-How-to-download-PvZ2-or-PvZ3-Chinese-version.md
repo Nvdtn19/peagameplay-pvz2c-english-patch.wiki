@@ -161,6 +161,10 @@ Once submitted, you should be fully verified and able to play PvZ3C!
 <details>
 <summary><h2>PvZ2 Chinese</h2></summary>
 
+> **⚠️ Important Warnings:**
+> - **Apple ID (Option 1 and Option 2 only):** Progress binding or syncing via **Apple ID** only works if you installed the game using **Option 1** or **Option 2**. It does not work with **Option 3** (sideloaded decrypted IPA).
+> - **WeChat:** If installing the game inside **LiveContainer**, you will not have progress binding or syncing via **WeChat**.
+
 The current possible way to save your progress is using Apple ID, Weibo or WeChat and this only works on iOS. **You can't transfer your progress to an Android device.** You must complete these steps in your device settings or apps before attempting to Bind or Transfer:
 
 - For Apple ID: Go to your device Settings and ensure you are logged into iCloud.
