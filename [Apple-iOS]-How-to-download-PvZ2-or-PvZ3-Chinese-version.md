@@ -35,7 +35,7 @@ If your Apple Account previously switched to the China region and acquired **植
 
 ### Step 1: Sideload iPadn Lite
 1. Download **`iPadn-2.3.5-lite-unsigned.ipa`** from the official GitHub Releases page: https://github.com/mengangs/ipadn/releases/latest
-2. Sign and install the unsigned IPA onto your device with your preferred signing tool, either with [AltStore](https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa), [iLoader](https://iloader.app)/[iLoaderX](https://github.com/iamgasgass/iLoaderX), [BariStore](https://github.com/barismd/BariStore), LiveContainer, your own certificate, etc.
+2. Sign and install the unsigned IPA onto your device with your preferred signing tool, either with [AltStore](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows), [iLoader](https://iloader.app)/[iLoaderX](https://github.com/iamgasgass/iLoaderX), [BariStore](https://github.com/barismd/BariStore), LiveContainer, your own certificate, etc.
    - *If running inside LiveContainer:* Long-press iPadn in LiveContainer and enable **Fix File Picker** so importing/exporting and one-click install work properly.
 
 ### Step 2: Log In to iPadn
@@ -62,7 +62,7 @@ Because creating a new China Apple Account or switching an existing account's re
 1. Download the decrypted IPA from either site below:
    - **Decrypt.day:** [PvZ2 Chinese](https://decrypt.day/app/id639516529), [PvZ3 Chinese](https://decrypt.day/app/id6742597160)
    - **ARMConverter:** [PvZ2 Chinese](https://armconverter.com/store/cn/app/-2-/id639516529?bundleId=com.popcap.ios.chs.PVZ2), [PvZ3 Chinese](https://armconverter.com/store/cn/app/-3/id6742597160?bundleId=com.plantsvszombies3.mengxing)
-2. Sideload the downloaded `.ipa` file onto your iPhone or iPad using your preferred signing/sideloading tool, either with [AltStore](https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa), [iLoader](https://iloader.app)/[iLoaderX](https://github.com/iamgasgass/iLoaderX), [BariStore](https://github.com/barismd/BariStore), LiveContainer, your own certificate, etc.
+2. Sideload the downloaded `.ipa` file onto your iPhone or iPad using your preferred signing/sideloading tool, either with [AltStore](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows), [iLoader](https://iloader.app)/[iLoaderX](https://github.com/iamgasgass/iLoaderX), [BariStore](https://github.com/barismd/BariStore), LiveContainer, your own certificate, etc.
    - **Note:** If installing the game inside LiveContainer, you will not have progress syncing via WeChat (see `Account binding and transferring to a new device` section below).
 
 </details>
